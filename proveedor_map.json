@@ -1,5 +1,5 @@
 {
- "_info": "Vinculo entre cada REF de camiseta de HOMBRE del catalogo y su producto en el proveedor (altogramaje). certeza: exacta=agregada desde el proveedor; alta=coincidencia por foto (muestra de 48 verificadas, 48 correctas); visual=revisada a ojo una por una; gemelos=el proveedor tiene 2 productos casi iguales (la talla cuenta agotada solo si ambos estan en 0).",
+ "_info": "Vinculo entre cada REF de camiseta de HOMBRE del catalogo y su producto en el proveedor (altogramaje). certeza: exacta=agregada desde el proveedor; alta=coincidencia por foto (muestra de 48 verificadas, 48 correctas); visual=revisada a ojo una por una; gemelos=el proveedor tiene 2 productos casi iguales (la talla cuenta agotada solo si ambos estan en 0). retiradas: REF quitadas del catalogo porque el proveedor ya no las tiene; si su producto (ids) vuelve a aparecer con stock, avisar. Productos del proveedor ocultan los agotados (stock 0 no sale en la vista).",
  "refs": {
   "1": {
    "ids": [
@@ -3485,15 +3485,6 @@
    ],
    "certeza": "alta"
   },
-  "494": {
-   "ids": [
-    "059e3ac7-8ebd-4d6f-a9de-cf2d214ab742"
-   ],
-   "nombres": [
-    "Hercules"
-   ],
-   "certeza": "alta"
-  },
   "495": {
    "ids": [
     "7a128933-413d-4ba8-863e-037e9f639c22"
@@ -3828,55 +3819,64 @@
     "Monastery letras"
    ],
    "certeza": "exacta"
+  },
+  "474": {
+   "ids": [
+    "9302cbe3-7965-4649-b3e9-b0d904c25da5"
+   ],
+   "nombres": [
+    "Boss bordada pedreria negra"
+   ],
+   "certeza": "visual-probable"
+  },
+  "323": {
+   "ids": [
+    "7c49a2b9-9849-4df5-bf47-9a3978fe2df1"
+   ],
+   "nombres": [
+    "Camiseta oversize blanca Undergold logo espalda"
+   ],
+   "certeza": "visual-probable"
+  },
+  "634": {
+   "ids": [
+    "5b3446f6-510e-416b-8692-384b45a162e0"
+   ],
+   "nombres": [
+    "Conejo negro"
+   ],
+   "certeza": "exacta"
+  },
+  "635": {
+   "ids": [
+    "c5142569-dbcf-42e9-a0f3-ffad5c2d879d"
+   ],
+   "nombres": [
+    "Conejo serpiente negra"
+   ],
+   "certeza": "exacta"
+  },
+  "636": {
+   "ids": [
+    "18c514cd-de8b-4d21-a069-9ef464c1ac0b"
+   ],
+   "nombres": [
+    "Niño flecha"
+   ],
+   "certeza": "exacta"
+  },
+  "637": {
+   "ids": [
+    "9cf07f37-de8b-4880-86e0-e67315d52dd9"
+   ],
+   "nombres": [
+    "Conejo marfil"
+   ],
+   "certeza": "exacta"
   }
  },
- "sin_vinculo": {
-  "9": "Escudo C blanca",
-  "16": "Emblema negra",
-  "20": "Escudo C negra",
-  "23": "UND letras negra",
-  "25": "Niña negra",
-  "30": "Cuadro ángeles negra",
-  "31": "Angelitos negra",
-  "40": "Génesis paloma",
-  "41": "UNDGLD letra roja blanca",
-  "43": "Ángeles blanca",
-  "47": "UND blanca",
-  "58": "Cordero",
-  "63": "Dollar blanca",
-  "65": "Monograma negra",
-  "68": "Stardust negra",
-  "107": "Caja gris negra",
-  "112": "Trompetas negra",
-  "119": "Franjas verde",
-  "129": "Firma roja blanca",
-  "157": "Boxeador azul",
-  "248": "Mano roja blanca",
-  "266": "Enmascarado blanca",
-  "276": "Sello spray negra",
-  "286": "Cuadros conejo roja",
-  "323": "Letras tono espalda blanca",
-  "330": "Caja roja conejo crema",
-  "331": "Cuadros conejo negra",
-  "335": "Vórtice negra",
-  "377": "Ángel 369 negra",
-  "383": "Luz cruz negra",
-  "397": "Personaje azul negra",
-  "420": "Ángel alas gris negra",
-  "422": "Rectángulo rojo letras negra",
-  "432": "Monja vendada corona blanca",
-  "441": "Ángel alas marfil",
-  "449": "Corazón mano billete blanca",
-  "455": "Monja gesto negra",
-  "474": "Boss sombra negra",
-  "477": "Conejo calavera brillos negra",
-  "485": "Corona alas blanca",
-  "488": "Mano granada negra"
- },
- "probables_sin_confirmar": {
-  "474": "Boss bordada pedreria negra",
-  "323": "Camiseta oversize blanca Undergold logo espalda"
- },
+ "sin_vinculo": {},
+ "probables_sin_confirmar": {},
  "posibles_duplicados_en_catalogo": [
   [
    133,
@@ -3897,8 +3897,210 @@
   "7c49a2b9-9849-4df5-bf47-9a3978fe2df1": "Camiseta oversize blanca Undergold logo espalda",
   "1933d96e-9dec-482f-808b-e52b54251fca": "Boss emblemas",
   "a1603e57-28e9-4a48-a1c7-20ab1e6b75fe": "Conejo vaquita",
-  "6e2d453b-4e59-423e-a91b-44485a01abc4": "Niño Angel",
-  "18c514cd-de8b-4d21-a069-9ef464c1ac0b": "Niño flecha",
-  "9cf07f37-de8b-4880-86e0-e67315d52dd9": "Conejo marfil"
+  "6e2d453b-4e59-423e-a91b-44485a01abc4": "Niño Angel"
+ },
+ "retiradas": {
+  "9": {
+   "nombre": "Escudo C blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "16": {
+   "nombre": "Emblema negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "20": {
+   "nombre": "Escudo C negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "23": {
+   "nombre": "UND letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "25": {
+   "nombre": "Niña negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "30": {
+   "nombre": "Cuadro ángeles negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "31": {
+   "nombre": "Angelitos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "40": {
+   "nombre": "Génesis paloma",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "41": {
+   "nombre": "UNDGLD letra roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "43": {
+   "nombre": "Ángeles blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "47": {
+   "nombre": "UND blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "58": {
+   "nombre": "Cordero",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "63": {
+   "nombre": "Dollar blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "65": {
+   "nombre": "Monograma negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "68": {
+   "nombre": "Stardust negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "107": {
+   "nombre": "Caja gris negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "112": {
+   "nombre": "Trompetas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "119": {
+   "nombre": "Franjas verde",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "129": {
+   "nombre": "Firma roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "157": {
+   "nombre": "Boxeador azul",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "248": {
+   "nombre": "Mano roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "266": {
+   "nombre": "Enmascarado blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "276": {
+   "nombre": "Sello spray negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "286": {
+   "nombre": "Cuadros conejo roja",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "330": {
+   "nombre": "Caja roja conejo crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "331": {
+   "nombre": "Cuadros conejo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "335": {
+   "nombre": "Vórtice negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "377": {
+   "nombre": "Ángel 369 negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "383": {
+   "nombre": "Luz cruz negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "397": {
+   "nombre": "Personaje azul negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "420": {
+   "nombre": "Ángel alas gris negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "422": {
+   "nombre": "Rectángulo rojo letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "432": {
+   "nombre": "Monja vendada corona blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "441": {
+   "nombre": "Ángel alas marfil",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "449": {
+   "nombre": "Corazón mano billete blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "455": {
+   "nombre": "Monja gesto negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "477": {
+   "nombre": "Conejo calavera brillos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "485": {
+   "nombre": "Corona alas blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "488": {
+   "nombre": "Mano granada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "494": {
+   "nombre": "Estatua espalda negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "059e3ac7-8ebd-4d6f-a9de-cf2d214ab742"
+   ]
+  }
  }
 }
