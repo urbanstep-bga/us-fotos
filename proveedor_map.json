@@ -19,15 +19,6 @@
    ],
    "certeza": "alta"
   },
-  "3": {
-   "ids": [
-    "c765c053-1fbf-4b79-9513-fa9a293f1323"
-   ],
-   "nombres": [
-    "UNDERGOLD dollar"
-   ],
-   "certeza": "alta"
-  },
   "4": {
    "ids": [
     "fb9c192c-950d-4726-b748-7269a04bf28b"
@@ -372,39 +363,12 @@
    ],
    "certeza": "alta"
   },
-  "56": {
-   "ids": [
-    "27c2ebf5-4964-4929-8f71-0a8641e368fd"
-   ],
-   "nombres": [
-    "Sagrado c"
-   ],
-   "certeza": "alta"
-  },
-  "57": {
-   "ids": [
-    "bb760051-59eb-4d2c-9147-ed869b7d7065"
-   ],
-   "nombres": [
-    "Soldado"
-   ],
-   "certeza": "alta"
-  },
   "59": {
    "ids": [
     "c363fb90-9e1a-43a9-ba3f-d4d439f1ec44"
    ],
    "nombres": [
     "369 fuego"
-   ],
-   "certeza": "alta"
-  },
-  "62": {
-   "ids": [
-    "b36a4cd5-ce8d-4609-a671-02c1ec7e7d66"
-   ],
-   "nombres": [
-    "Corazón rojo"
    ],
    "certeza": "alta"
   },
@@ -482,15 +446,6 @@
    ],
    "certeza": "alta"
   },
-  "76": {
-   "ids": [
-    "d31289b4-af8b-4ba3-9e40-c5f4ec2d12b3"
-   ],
-   "nombres": [
-    "Botella☠️"
-   ],
-   "certeza": "alta"
-  },
   "77": {
    "ids": [
     "83390455-91dc-419a-8a51-164d19a03f2d"
@@ -506,15 +461,6 @@
    ],
    "nombres": [
     "Clásica cursiva negra"
-   ],
-   "certeza": "alta"
-  },
-  "79": {
-   "ids": [
-    "fbe32513-959b-44b6-9747-2928bc855ece"
-   ],
-   "nombres": [
-    "UND Estrellas negra"
    ],
    "certeza": "alta"
   },
@@ -569,15 +515,6 @@
    ],
    "nombres": [
     "Karl letras"
-   ],
-   "certeza": "alta"
-  },
-  "87": {
-   "ids": [
-    "2ac99aea-cb68-42bf-ba8e-682d1ddfc4fa"
-   ],
-   "nombres": [
-    "UND rey Leon negra"
    ],
    "certeza": "alta"
   },
@@ -815,15 +752,6 @@
    ],
    "certeza": "alta"
   },
-  "125": {
-   "ids": [
-    "4d407d94-78d8-472d-9c43-dff74872c895"
-   ],
-   "nombres": [
-    "Hugo logo rayas"
-   ],
-   "certeza": "alta"
-  },
   "126": {
    "ids": [
     "eb529b8a-555d-43e4-beac-3cdfc2772ff1"
@@ -875,15 +803,6 @@
    ],
    "nombres": [
     "UND dos caras negra"
-   ],
-   "certeza": "visual"
-  },
-  "133": {
-   "ids": [
-    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
-   ],
-   "nombres": [
-    "Conejo lineas"
    ],
    "certeza": "visual"
   },
@@ -1012,15 +931,6 @@
    ],
    "nombres": [
     "Undergold Diablo"
-   ],
-   "certeza": "alta"
-  },
-  "151": {
-   "ids": [
-    "048a55ef-3b33-48a9-b4d1-d63aac16b6bb"
-   ],
-   "nombres": [
-    "Undergold angel estrellas"
    ],
    "certeza": "alta"
   },
@@ -1237,15 +1147,6 @@
    ],
    "nombres": [
     "Clemont blanca (C)"
-   ],
-   "certeza": "alta"
-  },
-  "181": {
-   "ids": [
-    "f1e95645-31de-49fb-95aa-386a7b87f65e"
-   ],
-   "nombres": [
-    "FLOR"
    ],
    "certeza": "alta"
   },
@@ -1737,15 +1638,6 @@
    ],
    "certeza": "visual"
   },
-  "241": {
-   "ids": [
-    "3e3d08f2-6c37-4e6b-a8d6-02d2455d0b48"
-   ],
-   "nombres": [
-    "Huella"
-   ],
-   "certeza": "alta"
-  },
   "242": {
    "ids": [
     "ab06c08c-b61b-41cf-8d33-d00b1cabf5fb"
@@ -1797,15 +1689,6 @@
    ],
    "nombres": [
     "Gradas"
-   ],
-   "certeza": "alta"
-  },
-  "249": {
-   "ids": [
-    "4bff185b-6151-4179-a086-5366324257cc"
-   ],
-   "nombres": [
-    "Medusa"
    ],
    "certeza": "alta"
   },
@@ -2232,15 +2115,6 @@
    ],
    "certeza": "visual"
   },
-  "309": {
-   "ids": [
-    "640449d0-677e-4221-a05b-f053f87e75bd"
-   ],
-   "nombres": [
-    "UND letras en vertical"
-   ],
-   "certeza": "alta"
-  },
   "312": {
    "ids": [
     "8c117ff7-ae32-44e7-bc00-9f02eb4e147e"
@@ -2349,15 +2223,6 @@
    ],
    "certeza": "alta"
   },
-  "332": {
-   "ids": [
-    "0598a2bf-4bd5-4cd7-b2c9-22bc565147e8"
-   ],
-   "nombres": [
-    "Letras en vertical"
-   ],
-   "certeza": "alta"
-  },
   "333": {
    "ids": [
     "960f6dfa-2f53-4562-88d1-96c9fbbb4aa8"
@@ -2385,30 +2250,12 @@
    ],
    "certeza": "alta"
   },
-  "337": {
-   "ids": [
-    "2c979d90-2e74-44f6-a52e-7c234dc65d2f"
-   ],
-   "nombres": [
-    "Rey nuevo"
-   ],
-   "certeza": "alta"
-  },
   "338": {
    "ids": [
     "c8c69ab7-4163-4038-b2da-b8a84093505f"
    ],
    "nombres": [
     "UNDERGOLD San Miguel"
-   ],
-   "certeza": "alta"
-  },
-  "339": {
-   "ids": [
-    "c8776674-d0c4-48be-bdbc-01bba72cc040"
-   ],
-   "nombres": [
-    "UNDERGOLD Miguel/dragon negra"
    ],
    "certeza": "alta"
   },
@@ -2574,15 +2421,6 @@
    ],
    "certeza": "alta"
   },
-  "366": {
-   "ids": [
-    "3543926a-9bbc-49f8-a2e1-60a1bd6d964e"
-   ],
-   "nombres": [
-    "UNDERGOLD Angeles dorados"
-   ],
-   "certeza": "alta"
-  },
   "367": {
    "ids": [
     "0b6b9388-18e1-4a78-8c40-81fe5db401ac"
@@ -2682,30 +2520,12 @@
    ],
    "certeza": "alta"
   },
-  "379": {
-   "ids": [
-    "fd8d60f4-b110-40cc-8b08-188039a44950"
-   ],
-   "nombres": [
-    "Rey nuevo"
-   ],
-   "certeza": "alta"
-  },
   "380": {
    "ids": [
     "37cdbe0b-78a1-4a6f-8e42-bbefe10e1cf1"
    ],
    "nombres": [
     "Indio"
-   ],
-   "certeza": "alta"
-  },
-  "381": {
-   "ids": [
-    "d18825f8-b126-4ff9-9bce-fc6a17141fb6"
-   ],
-   "nombres": [
-    "Calvo azul"
    ],
    "certeza": "alta"
   },
@@ -2862,30 +2682,12 @@
    ],
    "certeza": "alta"
   },
-  "405": {
-   "ids": [
-    "4494fca7-c3ac-43ee-a48c-eb32ee5b1bcf"
-   ],
-   "nombres": [
-    "Hugo letras rojas"
-   ],
-   "certeza": "alta"
-  },
   "406": {
    "ids": [
     "819e177b-579f-4587-a1d3-f91eabe2a2e2"
    ],
    "nombres": [
     "Conejo letras azul"
-   ],
-   "certeza": "alta"
-  },
-  "408": {
-   "ids": [
-    "bac885c9-b0c5-40ad-943a-7a0eaebe0b09"
-   ],
-   "nombres": [
-    "Emotion  caballito"
    ],
    "certeza": "alta"
   },
@@ -2943,15 +2745,6 @@
    ],
    "certeza": "alta"
   },
-  "418": {
-   "ids": [
-    "53d6ee0d-abb0-4b2a-9773-d2cbdcbca10e"
-   ],
-   "nombres": [
-    "UNDERGOLD Calavera"
-   ],
-   "certeza": "alta"
-  },
   "419": {
    "ids": [
     "e806dd3f-07f2-47af-83d0-4654b3a4eb77"
@@ -3003,15 +2796,6 @@
    ],
    "nombres": [
     "Conejo azul círculo blanco"
-   ],
-   "certeza": "alta"
-  },
-  "429": {
-   "ids": [
-    "94712dad-c0d6-43c1-8250-f6aa55d4bcd7"
-   ],
-   "nombres": [
-    "UND Virgen roja"
    ],
    "certeza": "alta"
   },
@@ -3087,17 +2871,6 @@
    ],
    "certeza": "visual"
   },
-  "439": {
-   "ids": [
-    "32b7c4c7-87af-49a3-ac98-db0d743900a4",
-    "1166cfa7-dd3d-4366-9d79-ff4ad03f2d5e"
-   ],
-   "nombres": [
-    "Conejo dálmata negro",
-    "Conejo dálmata negro"
-   ],
-   "certeza": "gemelos"
-  },
   "440": {
    "ids": [
     "aa3e16fe-57c2-40b7-a6fc-f9c4e24bf56f"
@@ -3122,15 +2895,6 @@
    ],
    "nombres": [
     "Boss caja azul"
-   ],
-   "certeza": "visual"
-  },
-  "444": {
-   "ids": [
-    "01011dc5-0d3e-4f23-adf4-cd584305092a"
-   ],
-   "nombres": [
-    "Hugo cuadros azul"
    ],
    "certeza": "visual"
   },
@@ -3176,15 +2940,6 @@
    ],
    "nombres": [
     "Mujer pato"
-   ],
-   "certeza": "alta"
-  },
-  "454": {
-   "ids": [
-    "6fb298f5-6b01-4fb0-8654-6bb8b94a7c60"
-   ],
-   "nombres": [
-    "Supreme monja blanca"
    ],
    "certeza": "alta"
   },
@@ -3467,15 +3222,6 @@
    ],
    "certeza": "alta"
   },
-  "492": {
-   "ids": [
-    "c08f5fd3-b76c-4804-a5cb-69f40cdd4ba3"
-   ],
-   "nombres": [
-    "Monastery tres caras"
-   ],
-   "certeza": "alta"
-  },
   "493": {
    "ids": [
     "480daf00-c9c2-4a3a-8e80-9f25a5ee95db"
@@ -3557,15 +3303,6 @@
    ],
    "certeza": "alta"
   },
-  "504": {
-   "ids": [
-    "f397007c-b18f-4387-af7b-68000a168189"
-   ],
-   "nombres": [
-    "Undergold samurai"
-   ],
-   "certeza": "alta"
-  },
   "505": {
    "ids": [
     "812026f3-531e-4796-ac6b-15f16723a874"
@@ -3613,39 +3350,12 @@
    ],
    "certeza": "gemelos"
   },
-  "510": {
-   "ids": [
-    "b1b90181-3814-4a37-9b0b-0377eda2b8ef"
-   ],
-   "nombres": [
-    "Conejo mosaico"
-   ],
-   "certeza": "alta"
-  },
-  "511": {
-   "ids": [
-    "409506b6-56b2-49fb-9ac5-56e711b6ccbc"
-   ],
-   "nombres": [
-    "UNDERGOLD ángel espada"
-   ],
-   "certeza": "alta"
-  },
   "512": {
    "ids": [
     "0bfb9e2f-e1a6-42f8-b3f7-650521d8b953"
    ],
    "nombres": [
     "Conejo gris circulo"
-   ],
-   "certeza": "alta"
-  },
-  "514": {
-   "ids": [
-    "baef2dd3-bcdf-4d5a-97b4-c6080ff4d457"
-   ],
-   "nombres": [
-    "Niño angel"
    ],
    "certeza": "alta"
   },
@@ -3666,24 +3376,6 @@
     "Boss rayas negra"
    ],
    "certeza": "alta"
-  },
-  "617": {
-   "ids": [
-    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
-   ],
-   "nombres": [
-    "Conejo lineas"
-   ],
-   "certeza": "exacta"
-  },
-  "618": {
-   "ids": [
-    "bdddf033-23a3-4c6a-ae01-82f6553f9bad"
-   ],
-   "nombres": [
-    "Conejo etrellas"
-   ],
-   "certeza": "exacta"
   },
   "619": {
    "ids": [
@@ -3748,15 +3440,6 @@
    ],
    "certeza": "exacta"
   },
-  "626": {
-   "ids": [
-    "3dd64212-69ef-4ae1-80d9-972610b2dab3"
-   ],
-   "nombres": [
-    "Emotion niño flecha"
-   ],
-   "certeza": "exacta"
-  },
   "627": {
    "ids": [
     "c6e0fb67-ed6e-4f35-9a23-c95d01670b1f"
@@ -3781,24 +3464,6 @@
    ],
    "nombres": [
     "Hugo militar"
-   ],
-   "certeza": "exacta"
-  },
-  "630": {
-   "ids": [
-    "39775954-9c83-412a-80da-3229f1dd7897"
-   ],
-   "nombres": [
-    "Letras bajando negra"
-   ],
-   "certeza": "exacta"
-  },
-  "631": {
-   "ids": [
-    "0394db06-1dcf-4d26-9898-f7b8313d8939"
-   ],
-   "nombres": [
-    "Conejo caja negra"
    ],
    "certeza": "exacta"
   },
@@ -3871,6 +3536,330 @@
    ],
    "nombres": [
     "Conejo marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "638": {
+   "ids": [
+    "b7dad38c-932e-41c9-81d8-4d259f03c3fb"
+   ],
+   "nombres": [
+    "Monastery logo en letras azul"
+   ],
+   "certeza": "exacta"
+  },
+  "639": {
+   "ids": [
+    "2519ddd2-ffeb-4eed-8e97-c1c5ebd7dd5e"
+   ],
+   "nombres": [
+    "Monastery estampada en letras"
+   ],
+   "certeza": "exacta"
+  },
+  "640": {
+   "ids": [
+    "6797d8c4-e5cb-435f-988b-cd4ce1106561"
+   ],
+   "nombres": [
+    "Nike marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "641": {
+   "ids": [
+    "c2993fac-f87b-4f14-9c1b-151ab1a2c34b"
+   ],
+   "nombres": [
+    "Hugo militar gris"
+   ],
+   "certeza": "exacta"
+  },
+  "642": {
+   "ids": [
+    "474c99ef-207e-4843-bfa7-407eef5abd12"
+   ],
+   "nombres": [
+    "Monte monastery"
+   ],
+   "certeza": "exacta"
+  },
+  "643": {
+   "ids": [
+    "85baa6e6-7606-4396-985a-ada501d74799"
+   ],
+   "nombres": [
+    "Monte monastery"
+   ],
+   "certeza": "exacta"
+  },
+  "644": {
+   "ids": [
+    "18216d37-8d0e-479d-83bb-0749d619f188"
+   ],
+   "nombres": [
+    "Hugo cuadro rojo marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "645": {
+   "ids": [
+    "24d998ef-382d-44fe-be6d-9c45a4857755"
+   ],
+   "nombres": [
+    "Louis estampado azul"
+   ],
+   "certeza": "exacta"
+  },
+  "646": {
+   "ids": [
+    "e5510af1-9004-4596-a682-933428fef6b0"
+   ],
+   "nombres": [
+    "Conejo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "647": {
+   "ids": [
+    "f44f2944-9885-44e7-9612-6df4e0ff88ac"
+   ],
+   "nombres": [
+    "Monastery logo letras"
+   ],
+   "certeza": "exacta"
+  },
+  "648": {
+   "ids": [
+    "9a76fa52-d6a2-4adb-94ec-50fc500635c7"
+   ],
+   "nombres": [
+    "Boss sombra"
+   ],
+   "certeza": "exacta"
+  },
+  "649": {
+   "ids": [
+    "d88af667-b153-430b-b05c-9642518bccf9"
+   ],
+   "nombres": [
+    "Boss 4 cuadros pedreria"
+   ],
+   "certeza": "exacta"
+  },
+  "650": {
+   "ids": [
+    "40e77a44-28d3-4fe6-beab-691b51992f0f"
+   ],
+   "nombres": [
+    "Hugo Beso negro"
+   ],
+   "certeza": "exacta"
+  },
+  "651": {
+   "ids": [
+    "8f1cc915-2978-426e-9ac1-92f7e387a3dd"
+   ],
+   "nombres": [
+    "Boss cuadro rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "652": {
+   "ids": [
+    "7ab9219f-ae3b-429a-9e1a-ec504c913f2c"
+   ],
+   "nombres": [
+    "Conejo animal print"
+   ],
+   "certeza": "exacta"
+  },
+  "653": {
+   "ids": [
+    "fe1f2575-57c6-40bc-b97f-8644a8a6c541"
+   ],
+   "nombres": [
+    "Conejo estampado gucci"
+   ],
+   "certeza": "exacta"
+  },
+  "654": {
+   "ids": [
+    "5bce3137-c05e-4952-a5eb-c066dab0f3bb"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "655": {
+   "ids": [
+    "09610e33-8d87-4954-8356-bae48700b633"
+   ],
+   "nombres": [
+    "Conejo clásico"
+   ],
+   "certeza": "exacta"
+  },
+  "656": {
+   "ids": [
+    "296ff160-2ad8-4630-894d-dd4ab9b1bb77"
+   ],
+   "nombres": [
+    "Conejo liso"
+   ],
+   "certeza": "exacta"
+  },
+  "657": {
+   "ids": [
+    "88c30a8a-c35d-4831-bb56-adb22649b694"
+   ],
+   "nombres": [
+    "Conejo estampado cuadritos"
+   ],
+   "certeza": "exacta"
+  },
+  "658": {
+   "ids": [
+    "1f2e0d8a-fb5c-4dac-8daa-6e2fc00ba1ad"
+   ],
+   "nombres": [
+    "Conejo animal print"
+   ],
+   "certeza": "exacta"
+  },
+  "659": {
+   "ids": [
+    "6f52b04a-4fb6-4ffa-80b0-6229b1d27030"
+   ],
+   "nombres": [
+    "Conejo estampado gucci"
+   ],
+   "certeza": "exacta"
+  },
+  "660": {
+   "ids": [
+    "cc5c33b9-e3df-43fb-8160-3416a35c7deb"
+   ],
+   "nombres": [
+    "Conejo clásico"
+   ],
+   "certeza": "exacta"
+  },
+  "661": {
+   "ids": [
+    "e1924bcc-6276-4884-9caf-95e89ea932b4"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "662": {
+   "ids": [
+    "9575f8ca-6834-4043-ad27-a20e6063e77c"
+   ],
+   "nombres": [
+    "Conejo clásico"
+   ],
+   "certeza": "exacta"
+  },
+  "663": {
+   "ids": [
+    "92197fad-5418-44a2-8a2d-9c458b709ea5"
+   ],
+   "nombres": [
+    "Hugo logo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "664": {
+   "ids": [
+    "a0df5195-8ce2-47db-aff2-cf71fef5c922"
+   ],
+   "nombres": [
+    "Mano corazón negra"
+   ],
+   "certeza": "exacta"
+  },
+  "665": {
+   "ids": [
+    "2f80096a-0ce4-4e98-8198-c4e69e44d5db"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "666": {
+   "ids": [
+    "e570bd2c-982f-4e8c-a158-5f66a1938959"
+   ],
+   "nombres": [
+    "Conejo estrellas negro"
+   ],
+   "certeza": "exacta"
+  },
+  "667": {
+   "ids": [
+    "86fc7b37-c7d6-441d-bb73-1eca54dc5ad1"
+   ],
+   "nombres": [
+    "Conejo degrade negro"
+   ],
+   "certeza": "exacta"
+  },
+  "668": {
+   "ids": [
+    "4ad9c639-07e1-4fd5-bb29-3ff56fa58075"
+   ],
+   "nombres": [
+    "Mano corazón"
+   ],
+   "certeza": "exacta"
+  },
+  "669": {
+   "ids": [
+    "fa33dae0-7d28-4f1e-b700-81d2c0796f87"
+   ],
+   "nombres": [
+    "Hugo logo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "670": {
+   "ids": [
+    "fd44f591-52a3-4de4-9f72-e5832d683fcd"
+   ],
+   "nombres": [
+    "Undergol pedreria"
+   ],
+   "certeza": "exacta"
+  },
+  "671": {
+   "ids": [
+    "b1b15a06-dd81-47e3-b1ca-d72735f81b26"
+   ],
+   "nombres": [
+    "Boss toda bordada"
+   ],
+   "certeza": "exacta"
+  },
+  "672": {
+   "ids": [
+    "0f339a77-562c-4a72-ad60-8da0bc32f788"
+   ],
+   "nombres": [
+    "Conejo degrade"
+   ],
+   "certeza": "exacta"
+  },
+  "673": {
+   "ids": [
+    "8c95628e-40a1-4462-94f0-c29c4f6640af"
+   ],
+   "nombres": [
+    "Nike jordan"
    ],
    "certeza": "exacta"
   }
@@ -4100,6 +4089,266 @@
    "motivo": "agotada en el proveedor",
    "ids": [
     "059e3ac7-8ebd-4d6f-a9de-cf2d214ab742"
+   ]
+  },
+  "3": {
+   "nombre": "Dollar negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c765c053-1fbf-4b79-9513-fa9a293f1323"
+   ]
+  },
+  "56": {
+   "nombre": "Sagrado C",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "27c2ebf5-4964-4929-8f71-0a8641e368fd"
+   ]
+  },
+  "57": {
+   "nombre": "Soldado",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bb760051-59eb-4d2c-9147-ed869b7d7065"
+   ]
+  },
+  "62": {
+   "nombre": "Corazón rojo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "b36a4cd5-ce8d-4609-a671-02c1ec7e7d66"
+   ]
+  },
+  "76": {
+   "nombre": "Botella negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "d31289b4-af8b-4ba3-9e40-c5f4ec2d12b3"
+   ]
+  },
+  "79": {
+   "nombre": "UND estrellas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "fbe32513-959b-44b6-9747-2928bc855ece"
+   ]
+  },
+  "87": {
+   "nombre": "UND rey león negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2ac99aea-cb68-42bf-ba8e-682d1ddfc4fa"
+   ]
+  },
+  "125": {
+   "nombre": "Franja roja negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4d407d94-78d8-472d-9c43-dff74872c895"
+   ]
+  },
+  "133": {
+   "nombre": "Conejo pedrería blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
+   ]
+  },
+  "151": {
+   "nombre": "Ángel oración crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "048a55ef-3b33-48a9-b4d1-d63aac16b6bb"
+   ]
+  },
+  "181": {
+   "nombre": "Rosa dorada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f1e95645-31de-49fb-95aa-386a7b87f65e"
+   ]
+  },
+  "241": {
+   "nombre": "Letras desgastadas blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3e3d08f2-6c37-4e6b-a8d6-02d2455d0b48"
+   ]
+  },
+  "249": {
+   "nombre": "Diosa negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4bff185b-6151-4179-a086-5366324257cc"
+   ]
+  },
+  "309": {
+   "nombre": "Letras vertical negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "640449d0-677e-4221-a05b-f053f87e75bd"
+   ]
+  },
+  "332": {
+   "nombre": "Letras vertical verde",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "0598a2bf-4bd5-4cd7-b2c9-22bc565147e8"
+   ]
+  },
+  "337": {
+   "nombre": "Abanico blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2c979d90-2e74-44f6-a52e-7c234dc65d2f"
+   ]
+  },
+  "339": {
+   "nombre": "Arcángel negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c8776674-d0c4-48be-bdbc-01bba72cc040"
+   ]
+  },
+  "366": {
+   "nombre": "Ángeles dorados negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3543926a-9bbc-49f8-a2e1-60a1bd6d964e"
+   ]
+  },
+  "379": {
+   "nombre": "Rey abanico negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "fd8d60f4-b110-40cc-8b08-188039a44950"
+   ]
+  },
+  "381": {
+   "nombre": "Calvo azul negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "d18825f8-b126-4ff9-9bce-fc6a17141fb6"
+   ]
+  },
+  "405": {
+   "nombre": "Letras rojas repetidas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4494fca7-c3ac-43ee-a48c-eb32ee5b1bcf"
+   ]
+  },
+  "408": {
+   "nombre": "Rayas horizontales blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bac885c9-b0c5-40ad-943a-7a0eaebe0b09"
+   ]
+  },
+  "418": {
+   "nombre": "Calavera gorra llamas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "53d6ee0d-abb0-4b2a-9773-d2cbdcbca10e"
+   ]
+  },
+  "429": {
+   "nombre": "Virgen manto dorado negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "94712dad-c0d6-43c1-8250-f6aa55d4bcd7"
+   ]
+  },
+  "439": {
+   "nombre": "Conejo dálmata puntos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "32b7c4c7-87af-49a3-ac98-db0d743900a4",
+    "1166cfa7-dd3d-4366-9d79-ff4ad03f2d5e"
+   ]
+  },
+  "444": {
+   "nombre": "Cuadros azules letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "01011dc5-0d3e-4f23-adf4-cd584305092a"
+   ]
+  },
+  "454": {
+   "nombre": "Monja gesto blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "6fb298f5-6b01-4fb0-8654-6bb8b94a7c60"
+   ]
+  },
+  "492": {
+   "nombre": "Calavera dorada crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c08f5fd3-b76c-4804-a5cb-69f40cdd4ba3"
+   ]
+  },
+  "504": {
+   "nombre": "Samurái espalda negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f397007c-b18f-4387-af7b-68000a168189"
+   ]
+  },
+  "510": {
+   "nombre": "Conejo calavera blanco negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "b1b90181-3814-4a37-9b0b-0377eda2b8ef"
+   ]
+  },
+  "511": {
+   "nombre": "Ángel espada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "409506b6-56b2-49fb-9ac5-56e711b6ccbc"
+   ]
+  },
+  "514": {
+   "nombre": "Ángel niño negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "baef2dd3-bcdf-4d5a-97b4-c6080ff4d457"
+   ]
+  },
+  "617": {
+   "nombre": "Conejo líneas",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
+   ]
+  },
+  "618": {
+   "nombre": "Conejo estrellas",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bdddf033-23a3-4c6a-ae01-82f6553f9bad"
+   ]
+  },
+  "626": {
+   "nombre": "Emotion niño flecha",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3dd64212-69ef-4ae1-80d9-972610b2dab3"
+   ]
+  },
+  "630": {
+   "nombre": "Letras bajando negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "39775954-9c83-412a-80da-3229f1dd7897"
+   ]
+  },
+  "631": {
+   "nombre": "Conejo caja negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "0394db06-1dcf-4d26-9898-f7b8313d8939"
    ]
   }
  }
