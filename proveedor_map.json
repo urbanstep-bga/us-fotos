@@ -237,15 +237,6 @@
    ],
    "certeza": "alta"
   },
-  "35": {
-   "ids": [
-    "bb27b095-47e5-4718-92d5-aaf9e2067b4e"
-   ],
-   "nombres": [
-    "Corazón rojo"
-   ],
-   "certeza": "alta"
-  },
   "36": {
    "ids": [
     "7a128933-413d-4ba8-863e-037e9f639c22"
@@ -261,15 +252,6 @@
    ],
    "nombres": [
     "UND"
-   ],
-   "certeza": "alta"
-  },
-  "39": {
-   "ids": [
-    "2914abd2-d8c8-4696-b90f-6b0fcacab1ec"
-   ],
-   "nombres": [
-    "Génesis PT3"
    ],
    "certeza": "alta"
   },
@@ -437,30 +419,12 @@
    ],
    "certeza": "alta"
   },
-  "75": {
-   "ids": [
-    "f3416ccf-76d7-4f3a-b5ee-19f91f60195d"
-   ],
-   "nombres": [
-    "Botella 💀"
-   ],
-   "certeza": "alta"
-  },
   "77": {
    "ids": [
     "83390455-91dc-419a-8a51-164d19a03f2d"
    ],
    "nombres": [
     "Letra gruesa negra"
-   ],
-   "certeza": "alta"
-  },
-  "78": {
-   "ids": [
-    "7ca73831-56de-41b2-bd82-89cf00b0c4d8"
-   ],
-   "nombres": [
-    "Clásica cursiva negra"
    ],
    "certeza": "alta"
   },
@@ -670,15 +634,6 @@
     "Conejo tornasol"
    ],
    "certeza": "visual"
-  },
-  "113": {
-   "ids": [
-    "910bc9b3-2e07-4d1f-bc2c-4f9305159450"
-   ],
-   "nombres": [
-    "Hugo cuadros negros"
-   ],
-   "certeza": "alta"
   },
   "114": {
    "ids": [
@@ -2106,15 +2061,6 @@
    ],
    "certeza": "visual"
   },
-  "308": {
-   "ids": [
-    "2a3c0709-77f6-41a5-af09-eb2b05bb86aa"
-   ],
-   "nombres": [
-    "Hugo firma al lado"
-   ],
-   "certeza": "visual"
-  },
   "312": {
    "ids": [
     "8c117ff7-ae32-44e7-bc00-9f02eb4e147e"
@@ -2439,15 +2385,6 @@
    ],
    "certeza": "alta"
   },
-  "369": {
-   "ids": [
-    "2838903d-d373-4371-a268-cd046c6acf98"
-   ],
-   "nombres": [
-    "UNDERGOLD Pistola negra"
-   ],
-   "certeza": "alta"
-  },
   "370": {
    "ids": [
     "0146e041-a6f6-4908-bae5-e32d1b79b589"
@@ -2556,15 +2493,6 @@
    ],
    "certeza": "alta"
   },
-  "387": {
-   "ids": [
-    "20327ca0-b40b-49b7-900d-cf523ecd609e"
-   ],
-   "nombres": [
-    "UND Colores"
-   ],
-   "certeza": "alta"
-  },
   "388": {
    "ids": [
     "6be51e49-6864-4911-b463-ce42f6875f6d"
@@ -2634,15 +2562,6 @@
    ],
    "nombres": [
     "Personaje azul"
-   ],
-   "certeza": "alta"
-  },
-  "396": {
-   "ids": [
-    "4dde7430-92f1-41da-8e04-428a7bd4a0fe"
-   ],
-   "nombres": [
-    "Damas 1999"
    ],
    "certeza": "alta"
   },
@@ -2942,15 +2861,6 @@
     "Mujer pato"
    ],
    "certeza": "alta"
-  },
-  "456": {
-   "ids": [
-    "8bd3c814-ec56-4ec5-9229-1face2744dc1"
-   ],
-   "nombres": [
-    "Emotion monja negra"
-   ],
-   "certeza": "visual"
   },
   "457": {
    "ids": [
@@ -3294,24 +3204,6 @@
    ],
    "certeza": "alta"
   },
-  "503": {
-   "ids": [
-    "4ac923af-0ea2-4274-bacd-81875c49bbfe"
-   ],
-   "nombres": [
-    "4 Angelitos"
-   ],
-   "certeza": "alta"
-  },
-  "505": {
-   "ids": [
-    "812026f3-531e-4796-ac6b-15f16723a874"
-   ],
-   "nombres": [
-    "Undergold 6.angeles"
-   ],
-   "certeza": "alta"
-  },
   "506": {
    "ids": [
     "863015cb-563d-47f0-af0f-00865b1187dc"
@@ -3410,15 +3302,6 @@
    ],
    "nombres": [
     "Conejo cuadro azul negro"
-   ],
-   "certeza": "exacta"
-  },
-  "623": {
-   "ids": [
-    "9767d9f3-6887-4c5f-8d83-6960c3bf7446"
-   ],
-   "nombres": [
-    "Camuflada"
    ],
    "certeza": "exacta"
   },
@@ -3728,15 +3611,6 @@
    ],
    "certeza": "exacta"
   },
-  "659": {
-   "ids": [
-    "6f52b04a-4fb6-4ffa-80b0-6229b1d27030"
-   ],
-   "nombres": [
-    "Conejo estampado gucci"
-   ],
-   "certeza": "exacta"
-  },
   "660": {
    "ids": [
     "cc5c33b9-e3df-43fb-8160-3416a35c7deb"
@@ -3761,15 +3635,6 @@
    ],
    "nombres": [
     "Conejo clásico"
-   ],
-   "certeza": "exacta"
-  },
-  "663": {
-   "ids": [
-    "92197fad-5418-44a2-8a2d-9c458b709ea5"
-   ],
-   "nombres": [
-    "Hugo logo rojo"
    ],
    "certeza": "exacta"
   },
@@ -3887,6 +3752,78 @@
    ],
    "nombres": [
     "Niño Angel"
+   ],
+   "certeza": "exacta"
+  },
+  "682": {
+   "ids": [
+    "17f4b7de-d8cd-4a91-af49-ae0a6ac6c31d"
+   ],
+   "nombres": [
+    "Emotion Jesús"
+   ],
+   "certeza": "exacta"
+  },
+  "683": {
+   "ids": [
+    "33e1fa51-bf0f-474a-aeae-b05b649c1a14"
+   ],
+   "nombres": [
+    "Nike Jordan marfi"
+   ],
+   "certeza": "exacta"
+  },
+  "684": {
+   "ids": [
+    "3fdb734a-1b38-4bfc-a38a-787446e5843d"
+   ],
+   "nombres": [
+    "Emotion negra Jesús"
+   ],
+   "certeza": "exacta"
+  },
+  "685": {
+   "ids": [
+    "4178649d-45fc-4be9-aa01-29218c37b82a"
+   ],
+   "nombres": [
+    "Alto relieve marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "686": {
+   "ids": [
+    "f25d4000-b78b-418b-8bc9-8184880a02c9"
+   ],
+   "nombres": [
+    "Conejo corrugado"
+   ],
+   "certeza": "exacta"
+  },
+  "687": {
+   "ids": [
+    "9e3244d8-967d-490d-8328-45cce77c4f24"
+   ],
+   "nombres": [
+    "Caja conejitos"
+   ],
+   "certeza": "exacta"
+  },
+  "688": {
+   "ids": [
+    "22717a90-ceab-4a3c-8f55-27c43ab14b97"
+   ],
+   "nombres": [
+    "Conejo estampado floral"
+   ],
+   "certeza": "exacta"
+  },
+  "689": {
+   "ids": [
+    "ff6f6018-bed4-410f-af6c-2dbf681d4531"
+   ],
+   "nombres": [
+    "Hugo cuadros negras"
    ],
    "certeza": "exacta"
   }
@@ -4373,6 +4310,111 @@
    "motivo": "ya no aparece en el proveedor",
    "ids": [
     "0394db06-1dcf-4d26-9898-f7b8313d8939"
+   ]
+  },
+  "35": {
+   "nombre": "Corazón rojo blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bb27b095-47e5-4718-92d5-aaf9e2067b4e"
+   ]
+  },
+  "39": {
+   "nombre": "Génesis PT3",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2914abd2-d8c8-4696-b90f-6b0fcacab1ec"
+   ]
+  },
+  "75": {
+   "nombre": "Botella blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f3416ccf-76d7-4f3a-b5ee-19f91f60195d"
+   ]
+  },
+  "78": {
+   "nombre": "Clásica cursiva negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "7ca73831-56de-41b2-bd82-89cf00b0c4d8"
+   ]
+  },
+  "113": {
+   "nombre": "Cuadros negros",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "910bc9b3-2e07-4d1f-bc2c-4f9305159450"
+   ]
+  },
+  "308": {
+   "nombre": "Firma tono negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2a3c0709-77f6-41a5-af09-eb2b05bb86aa"
+   ]
+  },
+  "369": {
+   "nombre": "Pistola catedral negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2838903d-d373-4371-a268-cd046c6acf98"
+   ]
+  },
+  "387": {
+   "nombre": "Colores franjas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "20327ca0-b40b-49b7-900d-cf523ecd609e"
+   ]
+  },
+  "396": {
+   "nombre": "Damas escudo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4dde7430-92f1-41da-8e04-428a7bd4a0fe"
+   ]
+  },
+  "456": {
+   "nombre": "Monja vendada corona negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "8bd3c814-ec56-4ec5-9229-1face2744dc1"
+   ]
+  },
+  "503": {
+   "nombre": "Ángeles espalda negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4ac923af-0ea2-4274-bacd-81875c49bbfe"
+   ]
+  },
+  "505": {
+   "nombre": "Ángeles círculo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "812026f3-531e-4796-ac6b-15f16723a874"
+   ]
+  },
+  "623": {
+   "nombre": "Camuflada",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "9767d9f3-6887-4c5f-8d83-6960c3bf7446"
+   ]
+  },
+  "659": {
+   "nombre": "Conejo Gucci negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "6f52b04a-4fb6-4ffa-80b0-6229b1d27030"
+   ]
+  },
+  "663": {
+   "nombre": "Hugo logo rojo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "92197fad-5418-44a2-8a2d-9c458b709ea5"
    ]
   }
  },
