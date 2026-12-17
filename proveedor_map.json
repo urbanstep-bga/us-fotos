@@ -1,0 +1,5531 @@
+{
+ "_info": "Vinculo entre cada REF de camiseta de HOMBRE del catalogo y su producto en el proveedor (altogramaje). certeza: exacta=agregada desde el proveedor; alta=coincidencia por foto (muestra de 48 verificadas, 48 correctas); visual=revisada a ojo una por una; gemelos=el proveedor tiene 2 productos casi iguales (la talla cuenta agotada solo si ambos estan en 0). retiradas: REF quitadas del catalogo porque el proveedor ya no las tiene; si su producto (ids) vuelve a aparecer con stock, avisar. Productos del proveedor ocultan los agotados (stock 0 no sale en la vista).",
+ "refs": {
+  "1": {
+   "ids": [
+    "2ef4270e-9637-45d2-83c2-eb56d7de5215"
+   ],
+   "nombres": [
+    "UND369"
+   ],
+   "certeza": "alta"
+  },
+  "2": {
+   "ids": [
+    "64ee50b1-e657-4560-a296-b8d613e8b2cf"
+   ],
+   "nombres": [
+    "Entrada griega"
+   ],
+   "certeza": "alta"
+  },
+  "4": {
+   "ids": [
+    "fb9c192c-950d-4726-b748-7269a04bf28b"
+   ],
+   "nombres": [
+    "Camiseta Hugo azul oscuros cuadros rojo"
+   ],
+   "certeza": "alta"
+  },
+  "6": {
+   "ids": [
+    "8edb892f-878e-4cb4-949b-83129d31a38b",
+    "b2a458d8-d424-434b-a3d8-bfa384556141"
+   ],
+   "nombres": [
+    "Camiseta azul Boss logo caja",
+    "Camiseta Boss Negra Logo Caja"
+   ],
+   "certeza": "gemelos"
+  },
+  "8": {
+   "ids": [
+    "01513e13-099a-4a79-a230-d7fd9afa954a"
+   ],
+   "nombres": [
+    "Camiseta negra Hugo logo rojo"
+   ],
+   "certeza": "alta"
+  },
+  "12": {
+   "ids": [
+    "d950c061-3e4a-40cd-bd91-ce43b0b78998"
+   ],
+   "nombres": [
+    "Clemont angelito"
+   ],
+   "certeza": "alta"
+  },
+  "13": {
+   "ids": [
+    "ddd2afde-eee3-4623-9b7f-609c582510e4"
+   ],
+   "nombres": [
+    "Y/OUT"
+   ],
+   "certeza": "alta"
+  },
+  "14": {
+   "ids": [
+    "a0f36f20-c39e-4b63-8239-9435031e1bc3"
+   ],
+   "nombres": [
+    "Niña"
+   ],
+   "certeza": "alta"
+  },
+  "15": {
+   "ids": [
+    "5b3812af-02e2-4c8c-9a50-1c3413dab898"
+   ],
+   "nombres": [
+    "Clemont emblema"
+   ],
+   "certeza": "alta"
+  },
+  "17": {
+   "ids": [
+    "138614c0-c86e-45fe-bd34-8b33d211e897"
+   ],
+   "nombres": [
+    "Clemont"
+   ],
+   "certeza": "alta"
+  },
+  "18": {
+   "ids": [
+    "4d39afe8-f9b6-449f-a1db-6d57cd88c5b1"
+   ],
+   "nombres": [
+    "UND 369"
+   ],
+   "certeza": "alta"
+  },
+  "19": {
+   "ids": [
+    "194641ee-2831-4b7d-82fb-f438c0c3dff7"
+   ],
+   "nombres": [
+    "Hugo cuadro negro pedreria"
+   ],
+   "certeza": "visual"
+  },
+  "21": {
+   "ids": [
+    "6a3d973b-a01c-42c8-90e2-fbf51ecda256"
+   ],
+   "nombres": [
+    "Saint theory"
+   ],
+   "certeza": "alta"
+  },
+  "22": {
+   "ids": [
+    "7a5d66fb-b48a-4502-9279-7d4378aeb2ab"
+   ],
+   "nombres": [
+    "Clemont Angelitos cuadro"
+   ],
+   "certeza": "alta"
+  },
+  "24": {
+   "ids": [
+    "e099a424-aa16-4e09-816f-9e94b9f02cc7"
+   ],
+   "nombres": [
+    "Milano"
+   ],
+   "certeza": "alta"
+  },
+  "26": {
+   "ids": [
+    "fc5b8959-7dad-4286-9bab-608435187d86"
+   ],
+   "nombres": [
+    "Spiderman"
+   ],
+   "certeza": "alta"
+  },
+  "27": {
+   "ids": [
+    "0f12cba6-19fd-4262-b100-f6a8e4f7bbfa"
+   ],
+   "nombres": [
+    "Spiderman"
+   ],
+   "certeza": "alta"
+  },
+  "28": {
+   "ids": [
+    "c3c77943-a7e6-47b0-bc03-ec69b11be724"
+   ],
+   "nombres": [
+    "Boxeador"
+   ],
+   "certeza": "alta"
+  },
+  "29": {
+   "ids": [
+    "3e800485-6948-424d-b5fe-5cdd287cea2a"
+   ],
+   "nombres": [
+    "Mano holograma"
+   ],
+   "certeza": "alta"
+  },
+  "32": {
+   "ids": [
+    "6729e2f2-e941-4074-bfcd-dcbd37c5b7a7"
+   ],
+   "nombres": [
+    "Angelitos"
+   ],
+   "certeza": "alta"
+  },
+  "33": {
+   "ids": [
+    "59571d16-dc74-4ab1-96b6-071a4288ee5b"
+   ],
+   "nombres": [
+    "Tommy"
+   ],
+   "certeza": "alta"
+  },
+  "34": {
+   "ids": [
+    "c968ba4d-1c64-4686-a0e2-e72053522656"
+   ],
+   "nombres": [
+    "Brazos"
+   ],
+   "certeza": "alta"
+  },
+  "36": {
+   "ids": [
+    "7a128933-413d-4ba8-863e-037e9f639c22"
+   ],
+   "nombres": [
+    "Boss caja  pedreria gris"
+   ],
+   "certeza": "visual"
+  },
+  "37": {
+   "ids": [
+    "10939194-79f2-4bb6-8056-6a2faa7942f0"
+   ],
+   "nombres": [
+    "UND"
+   ],
+   "certeza": "alta"
+  },
+  "42": {
+   "ids": [
+    "d40c5426-5677-4c63-ad00-dcdc4067ceb9"
+   ],
+   "nombres": [
+    "Jesús"
+   ],
+   "certeza": "alta"
+  },
+  "44": {
+   "ids": [
+    "3e73a881-9582-4894-84fd-eed1389418f6"
+   ],
+   "nombres": [
+    "Tommy"
+   ],
+   "certeza": "alta"
+  },
+  "45": {
+   "ids": [
+    "c0b87ac0-f4c6-4601-b57d-e36bbc166ad4"
+   ],
+   "nombres": [
+    "Conejo azul"
+   ],
+   "certeza": "alta"
+  },
+  "46": {
+   "ids": [
+    "06171932-8912-4789-8a06-fbf1bd2723e9"
+   ],
+   "nombres": [
+    "UNDERGOLD"
+   ],
+   "certeza": "alta"
+  },
+  "48": {
+   "ids": [
+    "60cadec3-5726-4ec1-b7e6-3ed1b0cac37e"
+   ],
+   "nombres": [
+    "Calvin klein"
+   ],
+   "certeza": "visual"
+  },
+  "49": {
+   "ids": [
+    "1ec07e26-d361-4c69-a586-6485c6cc3e84"
+   ],
+   "nombres": [
+    "Resurrección"
+   ],
+   "certeza": "alta"
+  },
+  "52": {
+   "ids": [
+    "92413506-03a7-4b04-b185-cd3dc3ac4888"
+   ],
+   "nombres": [
+    "UND espirales"
+   ],
+   "certeza": "alta"
+  },
+  "53": {
+   "ids": [
+    "59cad2bc-e12b-4965-9cdd-340b9f8a70e1"
+   ],
+   "nombres": [
+    "Cabeza casco"
+   ],
+   "certeza": "alta"
+  },
+  "54": {
+   "ids": [
+    "c76a1920-baec-4092-98a4-1d3fb0f1b0ab"
+   ],
+   "nombres": [
+    "UND SOL"
+   ],
+   "certeza": "alta"
+  },
+  "55": {
+   "ids": [
+    "3a520da1-f75a-4433-b96e-768e3e55a99c"
+   ],
+   "nombres": [
+    "UNDGLD letras rojo"
+   ],
+   "certeza": "alta"
+  },
+  "64": {
+   "ids": [
+    "49e88cbd-e3ca-490f-99ad-e74c1c7b3e6a",
+    "49e88cbd-e3ca-490f-99ad-e74c1c7b3e6a"
+   ],
+   "nombres": [
+    "Hugo cuadro azul",
+    "Hugo cuadro azul"
+   ],
+   "certeza": "gemelos"
+  },
+  "66": {
+   "ids": [
+    "a1e02ce0-9615-4b3f-bcc5-111d2143e2cf"
+   ],
+   "nombres": [
+    "Hugo cuadro azul"
+   ],
+   "certeza": "alta"
+  },
+  "67": {
+   "ids": [
+    "714a49cf-239c-4d30-aee0-063b3e5060e7"
+   ],
+   "nombres": [
+    "Rana"
+   ],
+   "certeza": "visual"
+  },
+  "70": {
+   "ids": [
+    "2a39d76c-e5bd-4ecb-96d9-23f8da5e0b6f"
+   ],
+   "nombres": [
+    "Hip-Hop"
+   ],
+   "certeza": "alta"
+  },
+  "71": {
+   "ids": [
+    "4af48740-81c7-486e-9cc8-69c4a48ef51c"
+   ],
+   "nombres": [
+    "Conejo letras"
+   ],
+   "certeza": "alta"
+  },
+  "72": {
+   "ids": [
+    "2fbec836-200d-4594-a5a0-519ea81acb0e"
+   ],
+   "nombres": [
+    "Clásica letra gruesa gris"
+   ],
+   "certeza": "alta"
+  },
+  "74": {
+   "ids": [
+    "d5ab0d87-49b9-4e61-a9bc-b69282852b27"
+   ],
+   "nombres": [
+    "UND Clásica media linea"
+   ],
+   "certeza": "alta"
+  },
+  "77": {
+   "ids": [
+    "83390455-91dc-419a-8a51-164d19a03f2d"
+   ],
+   "nombres": [
+    "Letra gruesa negra"
+   ],
+   "certeza": "alta"
+  },
+  "80": {
+   "ids": [
+    "9ad065ce-27c8-432d-8845-a12f3f7da0fe"
+   ],
+   "nombres": [
+    "Evolución"
+   ],
+   "certeza": "alta"
+  },
+  "82": {
+   "ids": [
+    "6d3cc95e-da52-4518-be7b-974c4fa46cee"
+   ],
+   "nombres": [
+    "Tony montana"
+   ],
+   "certeza": "alta"
+  },
+  "83": {
+   "ids": [
+    "1c83c1ec-9d06-4337-a760-8c698d25281e"
+   ],
+   "nombres": [
+    "POLO"
+   ],
+   "certeza": "alta"
+  },
+  "84": {
+   "ids": [
+    "f78006fd-9798-446d-880f-c155ab568607"
+   ],
+   "nombres": [
+    "UND estrellas"
+   ],
+   "certeza": "alta"
+  },
+  "85": {
+   "ids": [
+    "32024fe5-0d67-4576-aa8e-f31eecea9b62"
+   ],
+   "nombres": [
+    "UND evolución negra"
+   ],
+   "certeza": "alta"
+  },
+  "86": {
+   "ids": [
+    "ce027114-f288-42cf-973f-9404cc61671c"
+   ],
+   "nombres": [
+    "Karl letras"
+   ],
+   "certeza": "alta"
+  },
+  "88": {
+   "ids": [
+    "72ae0012-1e83-464d-b308-11ace7e92b70"
+   ],
+   "nombres": [
+    "UND rey leon"
+   ],
+   "certeza": "alta"
+  },
+  "89": {
+   "ids": [
+    "aa82adad-4c22-460a-9a1b-ed881f8b8412"
+   ],
+   "nombres": [
+    "UND lineas"
+   ],
+   "certeza": "alta"
+  },
+  "90": {
+   "ids": [
+    "2ec74f47-72d3-4165-a180-ce760c843106"
+   ],
+   "nombres": [
+    "Conejo recuadro amarrillo"
+   ],
+   "certeza": "alta"
+  },
+  "92": {
+   "ids": [
+    "3e1e7729-319c-466b-843c-a9e5f49148e7"
+   ],
+   "nombres": [
+    "Conejo ajedrez blanco"
+   ],
+   "certeza": "alta"
+  },
+  "93": {
+   "ids": [
+    "752a3470-674b-4fed-aa97-d8792793c732"
+   ],
+   "nombres": [
+    "Conejo ajedrez"
+   ],
+   "certeza": "alta"
+  },
+  "94": {
+   "ids": [
+    "13904640-368e-4558-b9b1-19d5979b4db4"
+   ],
+   "nombres": [
+    "UND líneas en letras"
+   ],
+   "certeza": "alta"
+  },
+  "95": {
+   "ids": [
+    "07656e48-0d08-4096-892d-7c6e15a2c174"
+   ],
+   "nombres": [
+    "Dos palomas"
+   ],
+   "certeza": "alta"
+  },
+  "97": {
+   "ids": [
+    "a198480a-0b7d-403d-aabb-5d9099a18a48"
+   ],
+   "nombres": [
+    "Erradura"
+   ],
+   "certeza": "alta"
+  },
+  "98": {
+   "ids": [
+    "d2ed80f5-82cd-470f-bebe-3d10ad72625b"
+   ],
+   "nombres": [
+    "UND paloma blanca"
+   ],
+   "certeza": "alta"
+  },
+  "99": {
+   "ids": [
+    "dabc4f3f-623c-47d6-8992-45dcfd04b2d8"
+   ],
+   "nombres": [
+    "UNDERGOLD erradura"
+   ],
+   "certeza": "alta"
+  },
+  "101": {
+   "ids": [
+    "e4969dd6-8887-4017-84b3-08f0ebfca7f7"
+   ],
+   "nombres": [
+    "Conejo brillo escarchado"
+   ],
+   "certeza": "visual"
+  },
+  "104": {
+   "ids": [
+    "d70fc310-159c-4b7e-8a12-a47bf4f03163"
+   ],
+   "nombres": [
+    "UND Eva"
+   ],
+   "certeza": "alta"
+  },
+  "106": {
+   "ids": [
+    "531f5912-6ddd-4121-94e4-da48fe5626a4"
+   ],
+   "nombres": [
+    "UND letra gruesa"
+   ],
+   "certeza": "alta"
+  },
+  "108": {
+   "ids": [
+    "ae3eff52-0a98-4bf9-b716-4384b9116f63"
+   ],
+   "nombres": [
+    "Boss rayas amarillas"
+   ],
+   "certeza": "alta"
+  },
+  "109": {
+   "ids": [
+    "48fc2c3e-cc39-4cd7-aec8-caa59db22ac2"
+   ],
+   "nombres": [
+    "UND Eva blanca"
+   ],
+   "certeza": "alta"
+  },
+  "110": {
+   "ids": [
+    "7f9083cf-c8e4-4c7c-8cee-0bebfa88517f"
+   ],
+   "nombres": [
+    "Hugo tres líneas verde"
+   ],
+   "certeza": "visual"
+  },
+  "114": {
+   "ids": [
+    "70eac593-8655-4848-8b27-c0d037bf2ae7"
+   ],
+   "nombres": [
+    "Conejo estampado serpiente"
+   ],
+   "certeza": "visual"
+  },
+  "116": {
+   "ids": [
+    "ff628452-6378-4dc9-bac8-9b55edad713d"
+   ],
+   "nombres": [
+    "Conejo negro escarchado"
+   ],
+   "certeza": "alta"
+  },
+  "118": {
+   "ids": [
+    "9aa93801-3634-4183-a5ac-71f813082648"
+   ],
+   "nombres": [
+    "UND letras en blanco"
+   ],
+   "certeza": "visual"
+  },
+  "121": {
+   "ids": [
+    "248cb160-eff3-4bee-8ccb-69654b88e2bf"
+   ],
+   "nombres": [
+    "Diesel logo negro blanca"
+   ],
+   "certeza": "alta"
+  },
+  "122": {
+   "ids": [
+    "9c9f347b-522e-4cb6-b872-cb19b1ae5355"
+   ],
+   "nombres": [
+    "Hugo blanca logo rojo"
+   ],
+   "certeza": "alta"
+  },
+  "124": {
+   "ids": [
+    "ed175b23-82c6-49bb-84d8-2dd8aaf537d9"
+   ],
+   "nombres": [
+    "Boss rayas azul"
+   ],
+   "certeza": "alta"
+  },
+  "126": {
+   "ids": [
+    "eb529b8a-555d-43e4-beac-3cdfc2772ff1"
+   ],
+   "nombres": [
+    "UND dos caras blanca"
+   ],
+   "certeza": "alta"
+  },
+  "127": {
+   "ids": [
+    "b73c4a91-f984-46bf-b0f8-2527efaa0373"
+   ],
+   "nombres": [
+    "Hugo logo rojo blanca"
+   ],
+   "certeza": "visual"
+  },
+  "128": {
+   "ids": [
+    "70f34f59-1901-436d-973a-b02bd3081403"
+   ],
+   "nombres": [
+    "Hugo beso blanca"
+   ],
+   "certeza": "alta"
+  },
+  "130": {
+   "ids": [
+    "4ad06ab4-cd2d-4404-99f1-c21c4b5fb898"
+   ],
+   "nombres": [
+    "Emotion blanca"
+   ],
+   "certeza": "alta"
+  },
+  "132": {
+   "ids": [
+    "dac2acf7-b57e-466b-b012-da89f2612a01"
+   ],
+   "nombres": [
+    "UND dos caras negra"
+   ],
+   "certeza": "visual"
+  },
+  "134": {
+   "ids": [
+    "c489af50-8bfe-442a-9f91-f86df7c11389"
+   ],
+   "nombres": [
+    "Hugo cuadros blancos"
+   ],
+   "certeza": "visual"
+  },
+  "136": {
+   "ids": [
+    "2723c3d2-55e7-472e-8063-fc79b060c6c4"
+   ],
+   "nombres": [
+    "Karl lagerfeld negra 🐱"
+   ],
+   "certeza": "alta"
+  },
+  "137": {
+   "ids": [
+    "4566e303-d237-4c56-9486-a992d9eecb75"
+   ],
+   "nombres": [
+    "Camiseta negra Psycho Bunny conejo naranja"
+   ],
+   "certeza": "alta"
+  },
+  "140": {
+   "ids": [
+    "9460246c-5a91-4bfc-98c0-cc31ca8501c9"
+   ],
+   "nombres": [
+    "UNDERGOLD Rosas"
+   ],
+   "certeza": "alta"
+  },
+  "141": {
+   "ids": [
+    "12192c0e-5078-4984-8dc9-47d7226876a6"
+   ],
+   "nombres": [
+    "Boss linea en O pedreria"
+   ],
+   "certeza": "alta"
+  },
+  "142": {
+   "ids": [
+    "1f04edd4-5ea8-4d8b-bd1b-457b12e79c95",
+    "1e1ec944-5785-4faf-a936-dbd2cb89b754"
+   ],
+   "nombres": [
+    "Camiseta Hugo línea a medias",
+    "Camiseta marfil Hugo franja pedreria"
+   ],
+   "certeza": "gemelos"
+  },
+  "143": {
+   "ids": [
+    "84a641d1-1adf-4aa5-b702-63eb7c2d7ab1"
+   ],
+   "nombres": [
+    "Camiseta oversize marfil Diesel logo rojo"
+   ],
+   "certeza": "alta"
+  },
+  "144": {
+   "ids": [
+    "9b1fd3e7-6eac-4e6f-aa38-caf87cdac9ef"
+   ],
+   "nombres": [
+    "Camiseta oversize marfil Boss pedreria"
+   ],
+   "certeza": "visual"
+  },
+  "145": {
+   "ids": [
+    "66c09c73-646b-4b70-97f7-e7300c397a8b"
+   ],
+   "nombres": [
+    "Psycho Bunny gafas naranjas"
+   ],
+   "certeza": "visual"
+  },
+  "146": {
+   "ids": [
+    "6d71b6fc-8772-4ee7-8911-a52366213d46"
+   ],
+   "nombres": [
+    "Undergold Diablo"
+   ],
+   "certeza": "alta"
+  },
+  "148": {
+   "ids": [
+    "66189c7b-c8cc-4d03-9c01-3bfd17f21953"
+   ],
+   "nombres": [
+    "Camiseta oversize negra M"
+   ],
+   "certeza": "alta"
+  },
+  "149": {
+   "ids": [
+    "dedac861-385a-4291-9768-e3641c101178"
+   ],
+   "nombres": [
+    "Camiseta letras  verde"
+   ],
+   "certeza": "alta"
+  },
+  "150": {
+   "ids": [
+    "af62dae5-8354-484d-802d-f071393312df"
+   ],
+   "nombres": [
+    "Undergold Diablo"
+   ],
+   "certeza": "alta"
+  },
+  "153": {
+   "ids": [
+    "e13ceb8c-0f8b-40f7-b25c-518a59875f5b"
+   ],
+   "nombres": [
+    "Camiseta negra Undergold rostro placa u.s.a"
+   ],
+   "certeza": "alta"
+  },
+  "154": {
+   "ids": [
+    "29bd37b3-5556-46c2-8898-3fa8c07f56de"
+   ],
+   "nombres": [
+    "Undergold Rosas"
+   ],
+   "certeza": "alta"
+  },
+  "155": {
+   "ids": [
+    "9fd63574-5522-430a-913c-e1e160b44f04"
+   ],
+   "nombres": [
+    "Camiseta marfil Karl Lagerfeld logo"
+   ],
+   "certeza": "alta"
+  },
+  "156": {
+   "ids": [
+    "ab6990c0-688e-4795-8e7e-400bda8c6968"
+   ],
+   "nombres": [
+    "Camiseta blanca Clemont M"
+   ],
+   "certeza": "alta"
+  },
+  "158": {
+   "ids": [
+    "aa8628de-79ad-49e2-a9c7-861f6724f9f8"
+   ],
+   "nombres": [
+    "Studio 055420"
+   ],
+   "certeza": "alta"
+  },
+  "159": {
+   "ids": [
+    "21504191-1988-41fe-a355-c8c6bf701ea4"
+   ],
+   "nombres": [
+    "Undergold planeta tierra atlas"
+   ],
+   "certeza": "alta"
+  },
+  "160": {
+   "ids": [
+    "dac53c44-f9b9-496c-a1ba-99ed07af2b03"
+   ],
+   "nombres": [
+    "Camiseta blanca Clemont dos leones"
+   ],
+   "certeza": "alta"
+  },
+  "161": {
+   "ids": [
+    "f341f7a0-3a08-499a-9029-3c1176061ccf"
+   ],
+   "nombres": [
+    "Camiseta negra Hugo logo rojo"
+   ],
+   "certeza": "visual"
+  },
+  "162": {
+   "ids": [
+    "0c5d24b0-483b-46e3-898e-b84f1ef71a36"
+   ],
+   "nombres": [
+    "Camiseta blanca Undergold manos tatuadas"
+   ],
+   "certeza": "alta"
+  },
+  "163": {
+   "ids": [
+    "da4d431e-1e66-4934-921d-f2d7dca0db05"
+   ],
+   "nombres": [
+    "Undergold  letra abreviada"
+   ],
+   "certeza": "alta"
+  },
+  "164": {
+   "ids": [
+    "4c4f0cd8-b834-4bf9-86ad-2f565d0e6a29"
+   ],
+   "nombres": [
+    "UNDERGOLD Helios blanca"
+   ],
+   "certeza": "alta"
+  },
+  "165": {
+   "ids": [
+    "a466ce35-8490-4dc2-b1f9-9ef5c14cce89"
+   ],
+   "nombres": [
+    "Camiseta marfil Diesel logo pecho"
+   ],
+   "certeza": "alta"
+  },
+  "166": {
+   "ids": [
+    "c8add3db-b907-4507-a7f6-5d6cb2316e49"
+   ],
+   "nombres": [
+    "Camiseta negra Undergold cartas"
+   ],
+   "certeza": "alta"
+  },
+  "171": {
+   "ids": [
+    "763afb17-8666-4206-bf1b-972c297ea8e1"
+   ],
+   "nombres": [
+    "Monastery recuadro pincelado"
+   ],
+   "certeza": "alta"
+  },
+  "172": {
+   "ids": [
+    "ff83a7db-99cf-4a0c-ab35-d8c8b9389a40"
+   ],
+   "nombres": [
+    "Camiseta oversize blanca Hugo logo rojo"
+   ],
+   "certeza": "visual"
+  },
+  "173": {
+   "ids": [
+    "66c2e6a3-aff9-4f01-afb5-110d404ed8f4"
+   ],
+   "nombres": [
+    "Camiseta blanca Undergold 369 frontal"
+   ],
+   "certeza": "visual"
+  },
+  "174": {
+   "ids": [
+    "e20644cb-225a-4a2b-b45d-036748db70a2"
+   ],
+   "nombres": [
+    "Camiseta negra Clemont dos leones"
+   ],
+   "certeza": "visual"
+  },
+  "175": {
+   "ids": [
+    "2a1648c3-4b00-4366-916e-4962d9fbd0dd"
+   ],
+   "nombres": [
+    "UNDERGOLD PLACA GRIS OSCURO"
+   ],
+   "certeza": "alta"
+  },
+  "176": {
+   "ids": [
+    "f0560816-78b4-49f0-ac40-2b225e606902"
+   ],
+   "nombres": [
+    "“H” Helios"
+   ],
+   "certeza": "alta"
+  },
+  "177": {
+   "ids": [
+    "eeda4358-a6db-442a-8b29-19518e665821"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca encapuchado"
+   ],
+   "certeza": "alta"
+  },
+  "178": {
+   "ids": [
+    "5a5c11fb-defd-4577-9e6b-affe931fbd0b"
+   ],
+   "nombres": [
+    "UNDERGOLD caballero de Rosas"
+   ],
+   "certeza": "alta"
+  },
+  "179": {
+   "ids": [
+    "7bc4e7f7-8ee3-43a6-9a76-e85391463d2a"
+   ],
+   "nombres": [
+    "Dior marfil"
+   ],
+   "certeza": "alta"
+  },
+  "180": {
+   "ids": [
+    "5ffa1b72-4cd8-489c-96b6-4631b1d92059"
+   ],
+   "nombres": [
+    "Clemont blanca (C)"
+   ],
+   "certeza": "alta"
+  },
+  "183": {
+   "ids": [
+    "fa06b408-2b5d-4b74-b06c-f4a734633ff5"
+   ],
+   "nombres": [
+    "UNDERGOLD negra clásica"
+   ],
+   "certeza": "visual"
+  },
+  "184": {
+   "ids": [
+    "45d55134-7d42-48db-bbcd-5e4e2dea7fb7"
+   ],
+   "nombres": [
+    "UNDERGOLD Guerrero"
+   ],
+   "certeza": "alta"
+  },
+  "185": {
+   "ids": [
+    "cec4cd6e-81bc-4f4d-97fb-6e50f3756a1f"
+   ],
+   "nombres": [
+    "Boss gris dos líneas amarillas"
+   ],
+   "certeza": "visual"
+  },
+  "186": {
+   "ids": [
+    "b9fda0a4-a88f-40aa-b81c-6f35970a914e"
+   ],
+   "nombres": [
+    "UNDERGOLD negra malla"
+   ],
+   "certeza": "visual"
+  },
+  "187": {
+   "ids": [
+    "413d3551-4ed8-461f-95fe-c42de170f700"
+   ],
+   "nombres": [
+    "UNDERGOLD camiseta negra niño placa"
+   ],
+   "certeza": "alta"
+  },
+  "188": {
+   "ids": [
+    "cba38c28-5ac5-4ef4-bb2d-e14d43e43539"
+   ],
+   "nombres": [
+    "UNDERGOLD camiseta blanca niño placa"
+   ],
+   "certeza": "alta"
+  },
+  "189": {
+   "ids": [
+    "07f4e897-93ef-4347-9b1a-2a2461a274ab"
+   ],
+   "nombres": [
+    "Camiseta Hugo blanca cuadrito rojo"
+   ],
+   "certeza": "alta"
+  },
+  "190": {
+   "ids": [
+    "362ce14c-a933-4cad-9bf1-ad7f0165a5b9"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca contramarcada"
+   ],
+   "certeza": "alta"
+  },
+  "191": {
+   "ids": [
+    "c7a95b3b-d3b6-401e-a494-2296092c5ed1"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca línea a medias"
+   ],
+   "certeza": "visual"
+  },
+  "192": {
+   "ids": [
+    "0bfcca18-e586-43a6-a102-18d669a23857"
+   ],
+   "nombres": [
+    "Camiseta Boss gris contramarcada"
+   ],
+   "certeza": "alta"
+  },
+  "193": {
+   "ids": [
+    "98384f00-bc63-41a5-9338-1c8cba8e0fd6"
+   ],
+   "nombres": [
+    "Camiseta Hugo blanca tres líneas rojas"
+   ],
+   "certeza": "alta"
+  },
+  "194": {
+   "ids": [
+    "a47c0776-4bed-4126-91f2-c7822bfb946b"
+   ],
+   "nombres": [
+    "Camiseta Hugo blancas tres líneas negra"
+   ],
+   "certeza": "visual"
+  },
+  "195": {
+   "ids": [
+    "909643af-8d96-4271-84ad-79f45f9fbb5c"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca tres lineas"
+   ],
+   "certeza": "alta"
+  },
+  "196": {
+   "ids": [
+    "d7c69cc7-510d-46f4-906d-93db96994e64"
+   ],
+   "nombres": [
+    "Camiseta Boss Bitcoin"
+   ],
+   "certeza": "alta"
+  },
+  "197": {
+   "ids": [
+    "b3408b46-2272-4396-869c-790700cc2547"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca periódico letras"
+   ],
+   "certeza": "visual"
+  },
+  "198": {
+   "ids": [
+    "d959df8e-5442-4047-86bd-6e8e1bb3d1c4"
+   ],
+   "nombres": [
+    "Camiseta Boss tres sellos"
+   ],
+   "certeza": "alta"
+  },
+  "199": {
+   "ids": [
+    "05580bcf-90b5-448b-a4c4-098be094dc20"
+   ],
+   "nombres": [
+    "Camiseta Boss Negra caja Pedrería"
+   ],
+   "certeza": "alta"
+  },
+  "200": {
+   "ids": [
+    "0ca8396a-7e76-4083-98fd-5ab12c184850"
+   ],
+   "nombres": [
+    "Camiseta marfil Diesel logo spray"
+   ],
+   "certeza": "visual"
+  },
+  "201": {
+   "ids": [
+    "6f84a7d4-222a-47f9-a2ea-e4597cf53b11"
+   ],
+   "nombres": [
+    "Camiseta negra Supreme recuadro rojo"
+   ],
+   "certeza": "alta"
+  },
+  "202": {
+   "ids": [
+    "eb8e3365-aff5-40a2-bca1-e0741f4817b5"
+   ],
+   "nombres": [
+    "Camiseta negra Undergold ojo y mano"
+   ],
+   "certeza": "alta"
+  },
+  "203": {
+   "ids": [
+    "c386244c-efa2-4394-b91c-45554927f361"
+   ],
+   "nombres": [
+    "Camiseta oversize blanca Undergold cartas de póker"
+   ],
+   "certeza": "alta"
+  },
+  "204": {
+   "ids": [
+    "071aaa71-87a3-4e49-ada3-16a1211a916d"
+   ],
+   "nombres": [
+    "Camiseta blanca Undergold letras a bajo"
+   ],
+   "certeza": "alta"
+  },
+  "205": {
+   "ids": [
+    "1cc87d67-c3e7-494d-b71e-8ee787ca4829"
+   ],
+   "nombres": [
+    "rostro en el espacio"
+   ],
+   "certeza": "alta"
+  },
+  "206": {
+   "ids": [
+    "e6ff637e-771e-4a95-ad16-a73b7143310c"
+   ],
+   "nombres": [
+    "Camiseta marfil Karl Lagerfeld rostro geometrico"
+   ],
+   "certeza": "alta"
+  },
+  "207": {
+   "ids": [
+    "16ddcb4d-9fde-4dfa-b450-4e13588dd8fc"
+   ],
+   "nombres": [
+    "Undergold ojo mano"
+   ],
+   "certeza": "alta"
+  },
+  "208": {
+   "ids": [
+    "59be3b07-6f4a-4243-bc97-cf957147b9d1"
+   ],
+   "nombres": [
+    "Camiseta oversize marfil Niño hojas"
+   ],
+   "certeza": "alta"
+  },
+  "209": {
+   "ids": [
+    "117a8f5d-d7c9-4ff7-b016-aa23187cfe66"
+   ],
+   "nombres": [
+    "Undergold Niño afro"
+   ],
+   "certeza": "alta"
+  },
+  "210": {
+   "ids": [
+    "b47d2c8a-037c-48f8-aa8f-e4885963c456"
+   ],
+   "nombres": [
+    "Camiseta oversize marfil Clemont sol"
+   ],
+   "certeza": "alta"
+  },
+  "211": {
+   "ids": [
+    "9084d0cf-5a62-42ca-9004-435492344f2f"
+   ],
+   "nombres": [
+    "blanca Undergold círculo ángel"
+   ],
+   "certeza": "alta"
+  },
+  "212": {
+   "ids": [
+    "26e92b82-da9c-4c50-bdaa-e68e621f3552"
+   ],
+   "nombres": [
+    "Undergold Negra zombie"
+   ],
+   "certeza": "alta"
+  },
+  "213": {
+   "ids": [
+    "5ec77784-b8da-414a-81d1-29773000daf7"
+   ],
+   "nombres": [
+    "Undergold cupido flecha"
+   ],
+   "certeza": "alta"
+  },
+  "214": {
+   "ids": [
+    "3bf80748-eba2-41f9-8e27-60877360afdb"
+   ],
+   "nombres": [
+    "Camiseta marfil Boss franja pedreria"
+   ],
+   "certeza": "visual"
+  },
+  "215": {
+   "ids": [
+    "9200dbb1-967f-40a4-904a-faa07dfc4e35"
+   ],
+   "nombres": [
+    "Camiseta oversize negra Niño hojas"
+   ],
+   "certeza": "alta"
+  },
+  "216": {
+   "ids": [
+    "e5f897d2-e913-441c-ad4c-602e360f69dd"
+   ],
+   "nombres": [
+    "Undergold rostro encapuchado"
+   ],
+   "certeza": "alta"
+  },
+  "217": {
+   "ids": [
+    "7bf4e5c2-8dd5-429b-b1b5-d065ee46ec9d"
+   ],
+   "nombres": [
+    "UND estatua"
+   ],
+   "certeza": "alta"
+  },
+  "219": {
+   "ids": [
+    "61bc5151-8d76-42a1-ba58-410f20b6a79e"
+   ],
+   "nombres": [
+    "Conejo logo letras"
+   ],
+   "certeza": "alta"
+  },
+  "221": {
+   "ids": [
+    "f3f171eb-71d7-45f9-9650-4bfa69694964"
+   ],
+   "nombres": [
+    "UNDERGOLD Virgen"
+   ],
+   "certeza": "alta"
+  },
+  "223": {
+   "ids": [
+    "3814774d-8992-4dd9-bcc2-00806a7b71f9"
+   ],
+   "nombres": [
+    "Boss linea en o"
+   ],
+   "certeza": "visual"
+  },
+  "226": {
+   "ids": [
+    "8a826c54-cf10-4191-b514-b3334251eb18"
+   ],
+   "nombres": [
+    "Diesel negra"
+   ],
+   "certeza": "alta"
+  },
+  "227": {
+   "ids": [
+    "b3df84eb-4561-4f97-9517-0c5ee0d95ab2"
+   ],
+   "nombres": [
+    "Conejo manchado"
+   ],
+   "certeza": "alta"
+  },
+  "229": {
+   "ids": [
+    "4c8bccb8-a3a0-45b1-bcf3-209060f57f01"
+   ],
+   "nombres": [
+    "UND Tony Montana gris"
+   ],
+   "certeza": "visual"
+  },
+  "230": {
+   "ids": [
+    "5302f0f7-e6a4-4c48-93b7-ab71e73e2912"
+   ],
+   "nombres": [
+    "Conejo recuadro blanca"
+   ],
+   "certeza": "alta"
+  },
+  "231": {
+   "ids": [
+    "d12776ae-4c9d-4785-b078-833cb443ab7b"
+   ],
+   "nombres": [
+    "Nubes"
+   ],
+   "certeza": "alta"
+  },
+  "233": {
+   "ids": [
+    "c152fc05-81d4-4804-b93a-fadc29bb1d3e"
+   ],
+   "nombres": [
+    "Calvo amarillo"
+   ],
+   "certeza": "visual"
+  },
+  "234": {
+   "ids": [
+    "8247949e-26a5-4222-a6a7-6075acaab83b"
+   ],
+   "nombres": [
+    "UND LADY"
+   ],
+   "certeza": "alta"
+  },
+  "235": {
+   "ids": [
+    "188c278a-917b-4319-8c3f-02e60d9c2dc3"
+   ],
+   "nombres": [
+    "UND LADY"
+   ],
+   "certeza": "visual"
+  },
+  "236": {
+   "ids": [
+    "fe5d8d6d-09a3-45f4-932e-5bf82f2b27c4"
+   ],
+   "nombres": [
+    "UND BOCA"
+   ],
+   "certeza": "alta"
+  },
+  "237": {
+   "ids": [
+    "60d44cda-7849-4718-9ad5-cf0514658a75"
+   ],
+   "nombres": [
+    "UND BOCA"
+   ],
+   "certeza": "alta"
+  },
+  "238": {
+   "ids": [
+    "e5ace44f-222b-4308-9266-2cef9707eb66",
+    "e9bd1e66-fb36-4281-ab15-30e6851879ef"
+   ],
+   "nombres": [
+    "Letras Estrella",
+    "Camiseta oversize marfil Undergold Golden Heritage"
+   ],
+   "certeza": "gemelos"
+  },
+  "239": {
+   "ids": [
+    "6dee5ab6-38e8-4d6a-a94b-2de475b007c8"
+   ],
+   "nombres": [
+    "Damas 1999"
+   ],
+   "certeza": "alta"
+  },
+  "240": {
+   "ids": [
+    "3843e7ee-1798-48ec-a28a-8aff68ca46b0"
+   ],
+   "nombres": [
+    "Huella"
+   ],
+   "certeza": "visual"
+  },
+  "242": {
+   "ids": [
+    "ab06c08c-b61b-41cf-8d33-d00b1cabf5fb"
+   ],
+   "nombres": [
+    "4 Angelitos"
+   ],
+   "certeza": "alta"
+  },
+  "243": {
+   "ids": [
+    "40dd3683-160a-4d9c-bec8-a48f271b7f76"
+   ],
+   "nombres": [
+    "Cristo"
+   ],
+   "certeza": "alta"
+  },
+  "244": {
+   "ids": [
+    "34ffe569-e535-4206-89e7-76266ca78ff5"
+   ],
+   "nombres": [
+    "Génesis PT1"
+   ],
+   "certeza": "visual"
+  },
+  "246": {
+   "ids": [
+    "0bae1766-dcdd-4aec-8240-e6355d288fa7"
+   ],
+   "nombres": [
+    "Virgen"
+   ],
+   "certeza": "alta"
+  },
+  "247": {
+   "ids": [
+    "5a176ec9-91d2-4882-a95b-204a2a7c6eb1"
+   ],
+   "nombres": [
+    "Gradas"
+   ],
+   "certeza": "alta"
+  },
+  "250": {
+   "ids": [
+    "b27d8006-4a9d-42aa-bec7-2fdf729c471a"
+   ],
+   "nombres": [
+    "Medusa"
+   ],
+   "certeza": "alta"
+  },
+  "251": {
+   "ids": [
+    "4bf9aa99-efa5-47c7-ae47-5d7e87ce13af"
+   ],
+   "nombres": [
+    "Cabeza"
+   ],
+   "certeza": "alta"
+  },
+  "252": {
+   "ids": [
+    "742f5c2e-7554-4c12-b3cf-2b7a2907afab"
+   ],
+   "nombres": [
+    "UND SOGA"
+   ],
+   "certeza": "alta"
+  },
+  "253": {
+   "ids": [
+    "43f7d767-f5ec-4d26-9fea-11777adbe1be"
+   ],
+   "nombres": [
+    "Círculo morado"
+   ],
+   "certeza": "alta"
+  },
+  "254": {
+   "ids": [
+    "809dcef5-db73-4f76-8934-050f31d480fc"
+   ],
+   "nombres": [
+    "Lacoste"
+   ],
+   "certeza": "visual"
+  },
+  "255": {
+   "ids": [
+    "78a2dcc5-4cc1-488a-93c0-0415a7447fb9"
+   ],
+   "nombres": [
+    "UNDERGOLD Calavera"
+   ],
+   "certeza": "alta"
+  },
+  "256": {
+   "ids": [
+    "9ae31cbf-6a92-4dc5-a869-73538b9ff9d6"
+   ],
+   "nombres": [
+    "UNDERGOLD  dos letras"
+   ],
+   "certeza": "alta"
+  },
+  "258": {
+   "ids": [
+    "b3c85cd5-9ae7-4946-989a-480e3b13c795"
+   ],
+   "nombres": [
+    "UNDERGOLD Águila"
+   ],
+   "certeza": "alta"
+  },
+  "259": {
+   "ids": [
+    "2096e2bd-a8e1-4f05-b2a0-531e46d61891"
+   ],
+   "nombres": [
+    "UNDERGOLD Cruz personas blanca"
+   ],
+   "certeza": "alta"
+  },
+  "260": {
+   "ids": [
+    "14cb5f90-e471-43b8-baa1-a5be5dd810f5"
+   ],
+   "nombres": [
+    "UNDERGOLD Paloma blanca"
+   ],
+   "certeza": "alta"
+  },
+  "261": {
+   "ids": [
+    "c72c8350-e7b3-4520-9546-1811e992b186"
+   ],
+   "nombres": [
+    "UNDERGOLD Paloma"
+   ],
+   "certeza": "alta"
+  },
+  "262": {
+   "ids": [
+    "5a5ac961-5092-4af2-a688-76de83a72a10"
+   ],
+   "nombres": [
+    "UNDERGOLD rostro placa u.s.a"
+   ],
+   "certeza": "alta"
+  },
+  "263": {
+   "ids": [
+    "79043c9d-7a96-4f4e-8592-80565d748d26"
+   ],
+   "nombres": [
+    "UNDERGOLD soldado"
+   ],
+   "certeza": "alta"
+  },
+  "264": {
+   "ids": [
+    "d682fb5e-861b-41eb-a966-6a82ce823713"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca Niño cupido"
+   ],
+   "certeza": "alta"
+  },
+  "267": {
+   "ids": [
+    "67b893a5-bb0f-444d-9fc7-8773ad059db5"
+   ],
+   "nombres": [
+    "UNDERGOLD corazón blanca"
+   ],
+   "certeza": "alta"
+  },
+  "268": {
+   "ids": [
+    "6faba8a4-6f7a-4de6-8351-cc9d8f2cddf9"
+   ],
+   "nombres": [
+    "UNDERGOLD linea roja"
+   ],
+   "certeza": "alta"
+  },
+  "269": {
+   "ids": [
+    "aefb1b7f-9118-4cdc-ab9f-09ab28e8994f"
+   ],
+   "nombres": [
+    "Boss mapa mundo"
+   ],
+   "certeza": "alta"
+  },
+  "270": {
+   "ids": [
+    "84810749-8cd4-4873-8577-4e704db371b1"
+   ],
+   "nombres": [
+    "Camiseta marfil Psycho Bunny conejito azul"
+   ],
+   "certeza": "alta"
+  },
+  "271": {
+   "ids": [
+    "fa81b2d2-19b1-4cd2-88e5-d9b0af3bb661"
+   ],
+   "nombres": [
+    "ángel sobre león"
+   ],
+   "certeza": "alta"
+  },
+  "272": {
+   "ids": [
+    "6c7cc304-eb2a-477c-a7f9-731b7e6df3da"
+   ],
+   "nombres": [
+    "Undergold Studio 055420"
+   ],
+   "certeza": "alta"
+  },
+  "273": {
+   "ids": [
+    "019464f1-0951-4755-bbf6-ade0f14b3473"
+   ],
+   "nombres": [
+    "UNDERGOLD PLACA GRIS"
+   ],
+   "certeza": "alta"
+  },
+  "274": {
+   "ids": [
+    "4b409814-c494-463e-ab63-de0bd829c0c3"
+   ],
+   "nombres": [
+    "Camiseta negra Undergold logo (R)"
+   ],
+   "certeza": "alta"
+  },
+  "275": {
+   "ids": [
+    "6fb73d98-b96f-4ed9-ab97-30f4d691cb59"
+   ],
+   "nombres": [
+    "Camiseta blanca Clemont logo parche gris"
+   ],
+   "certeza": "visual"
+  },
+  "277": {
+   "ids": [
+    "34c19c07-3d5a-44df-9db4-75d159d57ba3"
+   ],
+   "nombres": [
+    "Camiseta negra Undergold letras a bajo R"
+   ],
+   "certeza": "visual"
+  },
+  "278": {
+   "ids": [
+    "7029f0d3-8084-472e-be8b-7a8ffde3a8aa"
+   ],
+   "nombres": [
+    "Camiseta gris Undergold rostro placa u.s.a"
+   ],
+   "certeza": "alta"
+  },
+  "281": {
+   "ids": [
+    "29ff021c-af59-4d80-b2c0-757c2f47a8fb"
+   ],
+   "nombres": [
+    "Conejo cuadro celeste"
+   ],
+   "certeza": "alta"
+  },
+  "288": {
+   "ids": [
+    "9042f85f-d1b6-469f-a1a6-12cbc2c139f5"
+   ],
+   "nombres": [
+    "Camiseta marfil Undergold logo (R)"
+   ],
+   "certeza": "alta"
+  },
+  "289": {
+   "ids": [
+    "44cb530b-ae37-455b-8b7d-07e81639cce5"
+   ],
+   "nombres": [
+    "Camiseta negra Boss franjas doradas"
+   ],
+   "certeza": "alta"
+  },
+  "290": {
+   "ids": [
+    "3f2bcd70-d9eb-4e1b-b3e2-16b3072cc7d2"
+   ],
+   "nombres": [
+    "Monastery marfil pinceladas"
+   ],
+   "certeza": "alta"
+  },
+  "291": {
+   "ids": [
+    "12c8c25d-2ecf-4420-a9b4-7f436563ed02"
+   ],
+   "nombres": [
+    "Moneda"
+   ],
+   "certeza": "alta"
+  },
+  "292": {
+   "ids": [
+    "5b789b68-216b-4b29-a393-d0773da16b74"
+   ],
+   "nombres": [
+    "Boss gris mapa mundo"
+   ],
+   "certeza": "visual"
+  },
+  "293": {
+   "ids": [
+    "3d32eeb1-4d72-4899-903a-0212d5b76697"
+   ],
+   "nombres": [
+    "Calvin klein negra"
+   ],
+   "certeza": "alta"
+  },
+  "294": {
+   "ids": [
+    "315382a4-e0c1-47eb-a2c5-0d400e9c2184"
+   ],
+   "nombres": [
+    "Monastery astronauta blanca"
+   ],
+   "certeza": "alta"
+  },
+  "295": {
+   "ids": [
+    "6aa4bb94-0b9f-4b3f-afd8-990ece0479cf"
+   ],
+   "nombres": [
+    "UNDERGOLD marfil UND (R)"
+   ],
+   "certeza": "alta"
+  },
+  "298": {
+   "ids": [
+    "f3e30511-7b3c-43c1-921e-dede55b3dc51"
+   ],
+   "nombres": [
+    "UNDERGOLD malla"
+   ],
+   "certeza": "alta"
+  },
+  "299": {
+   "ids": [
+    "f5751788-a40c-4ea3-b807-f7f012022ce0"
+   ],
+   "nombres": [
+    "Boss blanca camuflada"
+   ],
+   "certeza": "alta"
+  },
+  "300": {
+   "ids": [
+    "418acec6-44e7-40de-aae3-a66333509580"
+   ],
+   "nombres": [
+    "Camiseta Diésel blanca logo rojo"
+   ],
+   "certeza": "alta"
+  },
+  "301": {
+   "ids": [
+    "f40c696a-3c3c-4ced-aa86-18504b54b42f"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca letras cursiva"
+   ],
+   "certeza": "alta"
+  },
+  "302": {
+   "ids": [
+    "65ed85c7-235d-4df7-a174-0c8cc33c7bb5"
+   ],
+   "nombres": [
+    "Boss Bitcoin"
+   ],
+   "certeza": "visual"
+  },
+  "303": {
+   "ids": [
+    "0d580c1d-3aa7-426c-b5d8-c1cd55d665a5"
+   ],
+   "nombres": [
+    "Boss negra letras plateadas"
+   ],
+   "certeza": "visual"
+  },
+  "305": {
+   "ids": [
+    "bfba25a7-46b4-425f-bf5d-0d29d6a33b0d"
+   ],
+   "nombres": [
+    "blanca Undergold Logo UG"
+   ],
+   "certeza": "alta"
+  },
+  "306": {
+   "ids": [
+    "04b74406-59ae-4402-bfe6-d85c54e32836"
+   ],
+   "nombres": [
+    "Undergold Manta"
+   ],
+   "certeza": "alta"
+  },
+  "307": {
+   "ids": [
+    "ca61d3b6-05b8-4e5c-8966-360f1e435058"
+   ],
+   "nombres": [
+    "Camiseta negra Clemont monograma dorado"
+   ],
+   "certeza": "visual"
+  },
+  "314": {
+   "ids": [
+    "2f44d474-da20-4463-9720-8356fc0dfed5"
+   ],
+   "nombres": [
+    "Boss mundo"
+   ],
+   "certeza": "alta"
+  },
+  "315": {
+   "ids": [
+    "9f79a620-cec3-492d-9764-1c4e8f7554cf"
+   ],
+   "nombres": [
+    "Apostoles"
+   ],
+   "certeza": "alta"
+  },
+  "316": {
+   "ids": [
+    "9b1dc2dc-9e7c-402c-a1f2-4534dc3bdae5"
+   ],
+   "nombres": [
+    "UNDERGOLD Cabeza"
+   ],
+   "certeza": "alta"
+  },
+  "317": {
+   "ids": [
+    "c3643206-3a85-4128-b188-e4a9c7a5865f"
+   ],
+   "nombres": [
+    "UNDERGOLD Moisés"
+   ],
+   "certeza": "alta"
+  },
+  "318": {
+   "ids": [
+    "d898ad3c-f681-42a0-910b-654816499c84"
+   ],
+   "nombres": [
+    "UNDERGOLD Moises"
+   ],
+   "certeza": "alta"
+  },
+  "321": {
+   "ids": [
+    "80708534-55c8-44c7-9d91-b0a59e1a5d25"
+   ],
+   "nombres": [
+    "Lacoste"
+   ],
+   "certeza": "visual"
+  },
+  "322": {
+   "ids": [
+    "eeea5591-5bbb-4466-9edd-b93682708331"
+   ],
+   "nombres": [
+    "UNDERGOLD zombie"
+   ],
+   "certeza": "alta"
+  },
+  "323": {
+   "ids": [
+    "7c49a2b9-9849-4df5-bf47-9a3978fe2df1"
+   ],
+   "nombres": [
+    "Camiseta oversize blanca Undergold logo espalda"
+   ],
+   "certeza": "visual-probable"
+  },
+  "324": {
+   "ids": [
+    "87a44556-1c2f-4649-8fb2-6bc86625b5a2"
+   ],
+   "nombres": [
+    "UNDERGOLD letra completa"
+   ],
+   "certeza": "visual"
+  },
+  "327": {
+   "ids": [
+    "52c3322a-847b-4843-81ff-83fd1c166739"
+   ],
+   "nombres": [
+    "Undergold angel óscar placa"
+   ],
+   "certeza": "alta"
+  },
+  "328": {
+   "ids": [
+    "7ab11809-3bff-4cee-8ec3-3da4fe9954c1"
+   ],
+   "nombres": [
+    "UNDERGOLD (R)"
+   ],
+   "certeza": "alta"
+  },
+  "333": {
+   "ids": [
+    "960f6dfa-2f53-4562-88d1-96c9fbbb4aa8"
+   ],
+   "nombres": [
+    "Angeles flauta"
+   ],
+   "certeza": "alta"
+  },
+  "334": {
+   "ids": [
+    "763fc972-b3a5-4566-a1e3-962d44bac6ba"
+   ],
+   "nombres": [
+    "Trinitas"
+   ],
+   "certeza": "visual"
+  },
+  "336": {
+   "ids": [
+    "a8029edd-a6b5-498b-af08-212128c809f0"
+   ],
+   "nombres": [
+    "UND Colores"
+   ],
+   "certeza": "alta"
+  },
+  "338": {
+   "ids": [
+    "c8c69ab7-4163-4038-b2da-b8a84093505f"
+   ],
+   "nombres": [
+    "UNDERGOLD San Miguel"
+   ],
+   "certeza": "alta"
+  },
+  "340": {
+   "ids": [
+    "bc1158ee-9a73-450f-b72d-05b30937566c"
+   ],
+   "nombres": [
+    "UNDERGOLD Miguel/Dragon"
+   ],
+   "certeza": "alta"
+  },
+  "341": {
+   "ids": [
+    "2a6d161e-a539-4efe-8b51-48ded5e5aba9"
+   ],
+   "nombres": [
+    "UNDERGOLD ángel nuevo"
+   ],
+   "certeza": "alta"
+  },
+  "342": {
+   "ids": [
+    "307c9a96-1901-4491-a55d-be18cc5a703e"
+   ],
+   "nombres": [
+    "UND CUPIDO"
+   ],
+   "certeza": "alta"
+  },
+  "343": {
+   "ids": [
+    "eeae34d6-99bf-41b3-a02c-69e7f26c0bbf"
+   ],
+   "nombres": [
+    "UNDERGOLD Corazon"
+   ],
+   "certeza": "alta"
+  },
+  "345": {
+   "ids": [
+    "2c3a7faa-6362-40e0-b6ff-c63a1651f46b"
+   ],
+   "nombres": [
+    "Camiseta blanca Diesel logo D"
+   ],
+   "certeza": "alta"
+  },
+  "348": {
+   "ids": [
+    "7122aa27-ca27-4598-bc28-972d8a20113d"
+   ],
+   "nombres": [
+    "Undergold franja  negra"
+   ],
+   "certeza": "visual"
+  },
+  "349": {
+   "ids": [
+    "c7e5da15-21f5-4aa3-a2b0-fdc63ce46d3c"
+   ],
+   "nombres": [
+    "Undergold rostro placa u.s.a"
+   ],
+   "certeza": "alta"
+  },
+  "350": {
+   "ids": [
+    "f97c8746-e0c7-4561-b558-45bb3c16d40b"
+   ],
+   "nombres": [
+    "Undergold moneda vikinga"
+   ],
+   "certeza": "alta"
+  },
+  "354": {
+   "ids": [
+    "ad6e82b5-3021-4dc4-b7da-8ee2f9c3d143"
+   ],
+   "nombres": [
+    "Camiseta negra Boss  tres sellos"
+   ],
+   "certeza": "visual"
+  },
+  "358": {
+   "ids": [
+    "e10196df-51cd-46cc-b9a9-a465fba7dc07"
+   ],
+   "nombres": [
+    "Undergold UND franja"
+   ],
+   "certeza": "visual"
+  },
+  "359": {
+   "ids": [
+    "1918e6bf-2ac0-4081-9b40-2a9924999d97"
+   ],
+   "nombres": [
+    "ángeles bebes"
+   ],
+   "certeza": "alta"
+  },
+  "361": {
+   "ids": [
+    "d963e1ec-33a6-4bb4-bb33-50bbc19601a2"
+   ],
+   "nombres": [
+    "Camiseta Diésel logo negro"
+   ],
+   "certeza": "alta"
+  },
+  "363": {
+   "ids": [
+    "9a5f164d-3a9a-4535-85d6-d5356505de7e"
+   ],
+   "nombres": [
+    "Camiseta Boss periódico blanca"
+   ],
+   "certeza": "alta"
+  },
+  "365": {
+   "ids": [
+    "2bf733bf-03f3-4d09-9dce-644f8adabb60"
+   ],
+   "nombres": [
+    "Lacoste camiseta negra"
+   ],
+   "certeza": "alta"
+  },
+  "367": {
+   "ids": [
+    "0b6b9388-18e1-4a78-8c40-81fe5db401ac"
+   ],
+   "nombres": [
+    "UNDERGOLD ángel y espada"
+   ],
+   "certeza": "alta"
+  },
+  "368": {
+   "ids": [
+    "90f6b247-9e2e-4f18-9301-6d53d7f0c58e"
+   ],
+   "nombres": [
+    "UNDERGOLD Pistola"
+   ],
+   "certeza": "alta"
+  },
+  "370": {
+   "ids": [
+    "0146e041-a6f6-4908-bae5-e32d1b79b589"
+   ],
+   "nombres": [
+    "UNDERGOLD rostro angel"
+   ],
+   "certeza": "alta"
+  },
+  "371": {
+   "ids": [
+    "f061d55c-7682-4747-94a8-80e67f37dc1b"
+   ],
+   "nombres": [
+    "UNDERGOLD rostro ángel negra"
+   ],
+   "certeza": "alta"
+  },
+  "372": {
+   "ids": [
+    "465ea80f-ca1e-4875-81ad-4c08fc06a6e5"
+   ],
+   "nombres": [
+    "UNDERGOLD Rebelión"
+   ],
+   "certeza": "visual"
+  },
+  "373": {
+   "ids": [
+    "4fb42e08-6adc-4e07-9046-60a01499aadd"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca cruz gris espalda"
+   ],
+   "certeza": "alta"
+  },
+  "375": {
+   "ids": [
+    "877e9d44-534a-427c-8922-77db2a9b39ef"
+   ],
+   "nombres": [
+    "UNDERGOLD NIÑO CUPIDO NEGRA"
+   ],
+   "certeza": "alta"
+  },
+  "376": {
+   "ids": [
+    "0fe62c76-c20e-47d9-a9a4-2d300162d272"
+   ],
+   "nombres": [
+    "UNDERGOLD dos letras gris"
+   ],
+   "certeza": "visual"
+  },
+  "378": {
+   "ids": [
+    "91b00b2f-ffe3-4397-83d5-3742ff13838e"
+   ],
+   "nombres": [
+    "UNDERGOLD óvalo, manos placa"
+   ],
+   "certeza": "alta"
+  },
+  "380": {
+   "ids": [
+    "37cdbe0b-78a1-4a6f-8e42-bbefe10e1cf1"
+   ],
+   "nombres": [
+    "Indio"
+   ],
+   "certeza": "alta"
+  },
+  "382": {
+   "ids": [
+    "acf49e18-fc4c-4bef-9d89-621dd1c9e6bc"
+   ],
+   "nombres": [
+    "Lucas"
+   ],
+   "certeza": "alta"
+  },
+  "384": {
+   "ids": [
+    "8d37a4b5-9d5e-4de3-9842-5217cc5617f1"
+   ],
+   "nombres": [
+    "Virgen sola"
+   ],
+   "certeza": "alta"
+  },
+  "385": {
+   "ids": [
+    "c68fe0df-c488-458f-b41a-5cd01c1677fd"
+   ],
+   "nombres": [
+    "Cruz de cristo"
+   ],
+   "certeza": "alta"
+  },
+  "388": {
+   "ids": [
+    "6be51e49-6864-4911-b463-ce42f6875f6d"
+   ],
+   "nombres": [
+    "Monastery blanca"
+   ],
+   "certeza": "alta"
+  },
+  "389": {
+   "ids": [
+    "01de18dd-fee6-46cf-b745-17368a755a16"
+   ],
+   "nombres": [
+    "Hércules"
+   ],
+   "certeza": "alta"
+  },
+  "390": {
+   "ids": [
+    "6b86cc6c-94a4-4014-b605-e22ac2ebf08e"
+   ],
+   "nombres": [
+    "UNDERGOLD Virgen"
+   ],
+   "certeza": "alta"
+  },
+  "391": {
+   "ids": [
+    "7d5218a0-c1c2-4ee7-a074-e6b959363834"
+   ],
+   "nombres": [
+    "UNDERGOLD arcángel Miguel"
+   ],
+   "certeza": "alta"
+  },
+  "392": {
+   "ids": [
+    "e1ae22f2-4302-46ab-a9d1-b38a8447579f"
+   ],
+   "nombres": [
+    "UNDERGOLD ángeles y lanzas"
+   ],
+   "certeza": "alta"
+  },
+  "393": {
+   "ids": [
+    "a67da2be-4a29-4789-b8e1-fa892592bdb2"
+   ],
+   "nombres": [
+    "UNDERGOLD angeles y lanzas en negro"
+   ],
+   "certeza": "alta"
+  },
+  "394": {
+   "ids": [
+    "a0e96b67-4ec7-43b1-9e0f-f83281ebcd74"
+   ],
+   "nombres": [
+    "Robot"
+   ],
+   "certeza": "alta"
+  },
+  "395": {
+   "ids": [
+    "edb34500-c8e5-49a2-aed6-010955ed4423"
+   ],
+   "nombres": [
+    "Personaje azul"
+   ],
+   "certeza": "alta"
+  },
+  "396": {
+   "ids": [
+    "4dde7430-92f1-41da-8e04-428a7bd4a0fe"
+   ],
+   "nombres": [
+    "Damas 1999 negra"
+   ],
+   "certeza": "alta"
+  },
+  "398": {
+   "ids": [
+    "8a1f0277-f6b8-4c3f-b664-3d137bfdd391"
+   ],
+   "nombres": [
+    "Monalisa"
+   ],
+   "certeza": "alta"
+  },
+  "402": {
+   "ids": [
+    "3c3bbbdd-3307-4d5f-a6b2-aecbfa3608eb"
+   ],
+   "nombres": [
+    "Boss caja azul"
+   ],
+   "certeza": "visual"
+  },
+  "404": {
+   "ids": [
+    "8c821a93-a214-46c5-a13e-920ac505e014"
+   ],
+   "nombres": [
+    "Hugo letras rojas blanca"
+   ],
+   "certeza": "alta"
+  },
+  "406": {
+   "ids": [
+    "819e177b-579f-4587-a1d3-f91eabe2a2e2"
+   ],
+   "nombres": [
+    "Conejo letras azul"
+   ],
+   "certeza": "alta"
+  },
+  "409": {
+   "ids": [
+    "da682ec0-ddc0-4ab1-b3a1-68036a95d5b5"
+   ],
+   "nombres": [
+    "Boss rayas"
+   ],
+   "certeza": "alta"
+  },
+  "413": {
+   "ids": [
+    "9efcbf8b-5733-4008-8413-a0727aae868a"
+   ],
+   "nombres": [
+    "Undergold Atlas y globo"
+   ],
+   "certeza": "alta"
+  },
+  "416": {
+   "ids": [
+    "4161f9c4-206c-4150-8ec5-79d347291603"
+   ],
+   "nombres": [
+    "marfil Undergold logo UG gris"
+   ],
+   "certeza": "alta"
+  },
+  "417": {
+   "ids": [
+    "4a8b1982-9184-4b68-a22c-aacd28e055a3"
+   ],
+   "nombres": [
+    "Angeles bebés"
+   ],
+   "certeza": "alta"
+  },
+  "419": {
+   "ids": [
+    "e806dd3f-07f2-47af-83d0-4654b3a4eb77"
+   ],
+   "nombres": [
+    "UNA  letras vertical"
+   ],
+   "certeza": "alta"
+  },
+  "423": {
+   "ids": [
+    "5f964b19-050c-4b9d-ad05-c4d5b8debc9d"
+   ],
+   "nombres": [
+    "Conejo círculo blanca"
+   ],
+   "certeza": "alta"
+  },
+  "424": {
+   "ids": [
+    "445e03fa-e67f-4763-a06e-73d1239cf7d1"
+   ],
+   "nombres": [
+    "Monastery clásica"
+   ],
+   "certeza": "alta"
+  },
+  "425": {
+   "ids": [
+    "91f0b349-9873-48ca-9c32-ea56480941cb"
+   ],
+   "nombres": [
+    "Boss cuadro rojo"
+   ],
+   "certeza": "visual"
+  },
+  "426": {
+   "ids": [
+    "aa880121-6d6e-4618-aa6a-c3e13b4635c0"
+   ],
+   "nombres": [
+    "Conejo azul oscuro"
+   ],
+   "certeza": "alta"
+  },
+  "427": {
+   "ids": [
+    "028a53e6-cbae-4f40-87f7-0f28be387924"
+   ],
+   "nombres": [
+    "Conejo azul círculo blanco"
+   ],
+   "certeza": "alta"
+  },
+  "433": {
+   "ids": [
+    "2a71e394-c4ba-45f4-bce0-8beb45068ae1"
+   ],
+   "nombres": [
+    "Hugo azul cuadros blancos"
+   ],
+   "certeza": "alta"
+  },
+  "434": {
+   "ids": [
+    "34b5d253-2bad-4616-ad0e-a2a4e8ebc361"
+   ],
+   "nombres": [
+    "Monastery luna azul"
+   ],
+   "certeza": "visual"
+  },
+  "435": {
+   "ids": [
+    "df3de847-3138-4363-a0aa-da9307529fea"
+   ],
+   "nombres": [
+    "Monastery luna blanca"
+   ],
+   "certeza": "alta"
+  },
+  "436": {
+   "ids": [
+    "3b20a6b3-9bc7-44d3-b6b1-c47e725e6868"
+   ],
+   "nombres": [
+    "Conejo letras verde"
+   ],
+   "certeza": "alta"
+  },
+  "437": {
+   "ids": [
+    "57d35473-3ed6-477e-99ee-6e90e74f78d2"
+   ],
+   "nombres": [
+    "Hugo caja azul pedreria"
+   ],
+   "certeza": "alta"
+  },
+  "438": {
+   "ids": [
+    "edf9fe54-177c-4b3f-b120-0f8163d5c6e8"
+   ],
+   "nombres": [
+    "Monastery luna"
+   ],
+   "certeza": "visual"
+  },
+  "443": {
+   "ids": [
+    "d3aa83a3-a85e-41dd-b608-1db7a4f9898f"
+   ],
+   "nombres": [
+    "Boss caja azul"
+   ],
+   "certeza": "visual"
+  },
+  "447": {
+   "ids": [
+    "9400e65f-6c4e-49a6-8501-551f3644d9fe"
+   ],
+   "nombres": [
+    "Planeta Tierra atlas"
+   ],
+   "certeza": "alta"
+  },
+  "451": {
+   "ids": [
+    "e0d71153-5612-42be-96c0-a9c0f9387bd4"
+   ],
+   "nombres": [
+    "Conejos letras amarillas"
+   ],
+   "certeza": "alta"
+  },
+  "452": {
+   "ids": [
+    "d68a5ff4-f34e-40e0-af6e-5083f7a0c172"
+   ],
+   "nombres": [
+    "Hugo firma negra"
+   ],
+   "certeza": "alta"
+  },
+  "453": {
+   "ids": [
+    "76102b7c-3275-4be5-b591-f96b47f30e6e"
+   ],
+   "nombres": [
+    "Mujer pato"
+   ],
+   "certeza": "alta"
+  },
+  "457": {
+   "ids": [
+    "36790172-7c40-48e7-a651-88fdb48037fc"
+   ],
+   "nombres": [
+    "Conejo letras negro"
+   ],
+   "certeza": "alta"
+  },
+  "458": {
+   "ids": [
+    "29875e99-76cc-4d04-922a-d06574bf238d"
+   ],
+   "nombres": [
+    "Caja cuatro conejos"
+   ],
+   "certeza": "alta"
+  },
+  "459": {
+   "ids": [
+    "33332d2e-809b-4b00-b312-e0cb696cfffd"
+   ],
+   "nombres": [
+    "Undergold manos tatuadas"
+   ],
+   "certeza": "alta"
+  },
+  "460": {
+   "ids": [
+    "ba183d60-b18b-439a-bf31-1bdc3a283f7d"
+   ],
+   "nombres": [
+    "Camiseta blanca Boss emblemas frontales"
+   ],
+   "certeza": "alta"
+  },
+  "461": {
+   "ids": [
+    "d5a4cd9d-193f-429e-8790-e4c69ee6471f"
+   ],
+   "nombres": [
+    "Calvo azul"
+   ],
+   "certeza": "alta"
+  },
+  "462": {
+   "ids": [
+    "9fec3ca6-f762-4495-a0d9-d2a18a818623"
+   ],
+   "nombres": [
+    "Letras gruesa verde"
+   ],
+   "certeza": "alta"
+  },
+  "463": {
+   "ids": [
+    "ec5d514b-dd1b-44e3-909e-386834d7fe8c"
+   ],
+   "nombres": [
+    "Boss logo bordado pedreria"
+   ],
+   "certeza": "visual"
+  },
+  "464": {
+   "ids": [
+    "c74113bb-3b98-495a-b11d-f9d7b5736653"
+   ],
+   "nombres": [
+    "Camiseta roja Boss logo pedreria"
+   ],
+   "certeza": "visual"
+  },
+  "465": {
+   "ids": [
+    "ddadeb4d-d716-42a9-b4c7-6d0d797115d0"
+   ],
+   "nombres": [
+    "Undergold logo abajo letra gris"
+   ],
+   "certeza": "alta"
+  },
+  "466": {
+   "ids": [
+    "27a33bcc-4dac-47d8-8ae9-60e9d4cd92ef"
+   ],
+   "nombres": [
+    "Undergold samurai espalda"
+   ],
+   "certeza": "alta"
+  },
+  "468": {
+   "ids": [
+    "3a7deeae-25d4-4e99-a480-aa54a3a6a18d"
+   ],
+   "nombres": [
+    "Camiseta negra Karl Lagerfeld logo"
+   ],
+   "certeza": "alta"
+  },
+  "469": {
+   "ids": [
+    "a5076388-a947-4f2c-8d68-649d95d9e974"
+   ],
+   "nombres": [
+    "Camiseta negra Boss linea cruz"
+   ],
+   "certeza": "alta"
+  },
+  "470": {
+   "ids": [
+    "00f55a53-e4b2-4b3c-b681-0df8348adbf5"
+   ],
+   "nombres": [
+    "Boss gris linea en o"
+   ],
+   "certeza": "visual"
+  },
+  "471": {
+   "ids": [
+    "0ff5ce60-50d9-4b83-bf51-464ae890c97d"
+   ],
+   "nombres": [
+    "Hugo cuadros azules"
+   ],
+   "certeza": "alta"
+  },
+  "472": {
+   "ids": [
+    "077bdbfe-ca47-4552-96e0-20437ef14a40"
+   ],
+   "nombres": [
+    "angel sobre león"
+   ],
+   "certeza": "alta"
+  },
+  "473": {
+   "ids": [
+    "d6e372f7-238e-4b39-a311-3d431bf1a144"
+   ],
+   "nombres": [
+    "Camiseta marfil Karl Lagerfeld logo ajedrez"
+   ],
+   "certeza": "alta"
+  },
+  "474": {
+   "ids": [
+    "9302cbe3-7965-4649-b3e9-b0d904c25da5"
+   ],
+   "nombres": [
+    "Boss bordada pedreria negra"
+   ],
+   "certeza": "visual-probable"
+  },
+  "475": {
+   "ids": [
+    "90a5dd37-dcb7-4774-bb66-03fbfe4bca57"
+   ],
+   "nombres": [
+    "Camiseta oversize marfil Undergold 369"
+   ],
+   "certeza": "alta"
+  },
+  "476": {
+   "ids": [
+    "384ec137-d3ac-4126-a654-3bead13443ec"
+   ],
+   "nombres": [
+    "Camiseta blanca Monastery recuadro negro"
+   ],
+   "certeza": "alta"
+  },
+  "479": {
+   "ids": [
+    "cd09b331-4c61-4059-bcb9-a8830cee71b4"
+   ],
+   "nombres": [
+    "Boss logo relieve"
+   ],
+   "certeza": "visual"
+  },
+  "480": {
+   "ids": [
+    "8d419116-8b06-4e30-abdc-c7d12098f37a"
+   ],
+   "nombres": [
+    "Camiseta negra Clemont escudo pequeno"
+   ],
+   "certeza": "alta"
+  },
+  "481": {
+   "ids": [
+    "d5a58c4d-01f1-4263-bbff-74fb6534d81f"
+   ],
+   "nombres": [
+    "Camiseta negra Karl Lagerfeld piedritas"
+   ],
+   "certeza": "alta"
+  },
+  "482": {
+   "ids": [
+    "a42cb6ed-0760-40a4-b112-f40bcecf6578"
+   ],
+   "nombres": [
+    "UND Circulo"
+   ],
+   "certeza": "alta"
+  },
+  "484": {
+   "ids": [
+    "00466ee8-207b-4b7a-8b53-4e6c04f8a1cb"
+   ],
+   "nombres": [
+    "Óvalo 369"
+   ],
+   "certeza": "alta"
+  },
+  "486": {
+   "ids": [
+    "6cf691b3-159c-4a87-b419-796221385835"
+   ],
+   "nombres": [
+    "Camiseta oversize blanca Undergold querubines y columnas"
+   ],
+   "certeza": "alta"
+  },
+  "487": {
+   "ids": [
+    "de16a59c-eb9c-4a75-a33e-8cdcbd2a31ba"
+   ],
+   "nombres": [
+    "Camiseta Boss blanca caja gris"
+   ],
+   "certeza": "visual"
+  },
+  "489": {
+   "ids": [
+    "5afd792f-1eb5-4a28-879c-e26c78059489"
+   ],
+   "nombres": [
+    "Boss bordada pedrería plateada"
+   ],
+   "certeza": "alta"
+  },
+  "490": {
+   "ids": [
+    "dd3d7242-4322-4c45-b218-e0a826eb2d48"
+   ],
+   "nombres": [
+    "Círculo morado"
+   ],
+   "certeza": "alta"
+  },
+  "491": {
+   "ids": [
+    "8147f067-d31e-4db9-aad2-5b8cff73c448"
+   ],
+   "nombres": [
+    "Monastery STM"
+   ],
+   "certeza": "alta"
+  },
+  "493": {
+   "ids": [
+    "480daf00-c9c2-4a3a-8e80-9f25a5ee95db"
+   ],
+   "nombres": [
+    "UNDERGOLD ángeles dorados"
+   ],
+   "certeza": "alta"
+  },
+  "495": {
+   "ids": [
+    "7a128933-413d-4ba8-863e-037e9f639c22"
+   ],
+   "nombres": [
+    "Boss caja  pedreria gris"
+   ],
+   "certeza": "visual"
+  },
+  "496": {
+   "ids": [
+    "fc30cbbd-3a35-402e-9f19-a3ad1c06dded"
+   ],
+   "nombres": [
+    "Camiseta Hugo blanca cuadro rojo"
+   ],
+   "certeza": "visual"
+  },
+  "499": {
+   "ids": [
+    "07489ca7-7637-4984-878a-8fa35fc8f3a8"
+   ],
+   "nombres": [
+    "Calvin klein blanca"
+   ],
+   "certeza": "alta"
+  },
+  "500": {
+   "ids": [
+    "c7f33162-474a-4525-9504-84af997b1643"
+   ],
+   "nombres": [
+    "Camiseta negra Clemont sol dorado"
+   ],
+   "certeza": "alta"
+  },
+  "501": {
+   "ids": [
+    "cb32b76e-fc3d-40eb-b14e-84e8d326ec5e"
+   ],
+   "nombres": [
+    "UND Virgen roja"
+   ],
+   "certeza": "alta"
+  },
+  "502": {
+   "ids": [
+    "95088016-026c-4436-9964-da8df1a05d49"
+   ],
+   "nombres": [
+    "UND Tony Montana rojo"
+   ],
+   "certeza": "alta"
+  },
+  "506": {
+   "ids": [
+    "863015cb-563d-47f0-af0f-00865b1187dc"
+   ],
+   "nombres": [
+    "Undergold bebe BMW"
+   ],
+   "certeza": "alta"
+  },
+  "507": {
+   "ids": [
+    "1862915b-dcdf-45f3-a467-ad9d37ab33c4"
+   ],
+   "nombres": [
+    "UNDERGOLD óvalo, manos placa"
+   ],
+   "certeza": "alta"
+  },
+  "508": {
+   "ids": [
+    "4620cb56-df93-482c-ae70-76a4d14dae7b"
+   ],
+   "nombres": [
+    "UNDERGOLD BMW"
+   ],
+   "certeza": "alta"
+  },
+  "509": {
+   "ids": [
+    "1e1ec944-5785-4faf-a936-dbd2cb89b754",
+    "1f04edd4-5ea8-4d8b-bd1b-457b12e79c95"
+   ],
+   "nombres": [
+    "Camiseta marfil Hugo franja pedreria",
+    "Camiseta Hugo línea a medias"
+   ],
+   "certeza": "gemelos"
+  },
+  "512": {
+   "ids": [
+    "0bfb9e2f-e1a6-42f8-b3f7-650521d8b953"
+   ],
+   "nombres": [
+    "Conejo gris circulo"
+   ],
+   "certeza": "alta"
+  },
+  "515": {
+   "ids": [
+    "ea2c17fc-63ca-488d-b97b-22a8b6e91af7"
+   ],
+   "nombres": [
+    "Hugo logo negro"
+   ],
+   "certeza": "alta"
+  },
+  "619": {
+   "ids": [
+    "fda74c78-b987-435b-bb34-afcd19574b13"
+   ],
+   "nombres": [
+    "Monastery azul"
+   ],
+   "certeza": "exacta"
+  },
+  "620": {
+   "ids": [
+    "ada6708d-1e89-49a1-ab0b-c8c29497e4d7"
+   ],
+   "nombres": [
+    "Conejo cuadro morado"
+   ],
+   "certeza": "exacta"
+  },
+  "621": {
+   "ids": [
+    "e47e68d6-3618-45ca-99b8-ed57e7f76671"
+   ],
+   "nombres": [
+    "Hugo mujer pato marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "622": {
+   "ids": [
+    "bc2a4a35-eaeb-4522-a88e-812fa3eeeee4"
+   ],
+   "nombres": [
+    "Conejo cuadro azul negro"
+   ],
+   "certeza": "exacta"
+  },
+  "625": {
+   "ids": [
+    "f212a719-f7a1-4d4d-bf77-f4b1699468fd"
+   ],
+   "nombres": [
+    "Vuitton marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "627": {
+   "ids": [
+    "c6e0fb67-ed6e-4f35-9a23-c95d01670b1f"
+   ],
+   "nombres": [
+    "Nike negra"
+   ],
+   "certeza": "exacta"
+  },
+  "628": {
+   "ids": [
+    "237269bc-bf1c-4193-ac13-0257c30f7119"
+   ],
+   "nombres": [
+    "Louis negra"
+   ],
+   "certeza": "exacta"
+  },
+  "629": {
+   "ids": [
+    "f8cb1149-da5e-4e3f-9ae9-a9d86ab3c64c"
+   ],
+   "nombres": [
+    "Hugo militar"
+   ],
+   "certeza": "exacta"
+  },
+  "631": {
+   "ids": [
+    "0394db06-1dcf-4d26-9898-f7b8313d8939"
+   ],
+   "nombres": [
+    "cuatro conejos"
+   ],
+   "certeza": "alta"
+  },
+  "632": {
+   "ids": [
+    "87af4bca-8112-4144-a758-8ca36c7c48db"
+   ],
+   "nombres": [
+    "Letras bajando marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "633": {
+   "ids": [
+    "dfc4a58f-3033-411d-93bb-d72fbd70e041"
+   ],
+   "nombres": [
+    "Monastery letras"
+   ],
+   "certeza": "exacta"
+  },
+  "634": {
+   "ids": [
+    "5b3446f6-510e-416b-8692-384b45a162e0"
+   ],
+   "nombres": [
+    "Conejo negro"
+   ],
+   "certeza": "exacta"
+  },
+  "635": {
+   "ids": [
+    "c5142569-dbcf-42e9-a0f3-ffad5c2d879d"
+   ],
+   "nombres": [
+    "Conejo serpiente negra"
+   ],
+   "certeza": "exacta"
+  },
+  "636": {
+   "ids": [
+    "18c514cd-de8b-4d21-a069-9ef464c1ac0b"
+   ],
+   "nombres": [
+    "Niño flecha"
+   ],
+   "certeza": "exacta"
+  },
+  "638": {
+   "ids": [
+    "b7dad38c-932e-41c9-81d8-4d259f03c3fb"
+   ],
+   "nombres": [
+    "Monastery logo en letras azul"
+   ],
+   "certeza": "exacta"
+  },
+  "639": {
+   "ids": [
+    "2519ddd2-ffeb-4eed-8e97-c1c5ebd7dd5e"
+   ],
+   "nombres": [
+    "Monastery estampada en letras"
+   ],
+   "certeza": "exacta"
+  },
+  "640": {
+   "ids": [
+    "6797d8c4-e5cb-435f-988b-cd4ce1106561"
+   ],
+   "nombres": [
+    "Nike marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "641": {
+   "ids": [
+    "c2993fac-f87b-4f14-9c1b-151ab1a2c34b"
+   ],
+   "nombres": [
+    "Hugo militar gris"
+   ],
+   "certeza": "exacta"
+  },
+  "642": {
+   "ids": [
+    "474c99ef-207e-4843-bfa7-407eef5abd12"
+   ],
+   "nombres": [
+    "Monte monastery"
+   ],
+   "certeza": "exacta"
+  },
+  "643": {
+   "ids": [
+    "85baa6e6-7606-4396-985a-ada501d74799"
+   ],
+   "nombres": [
+    "Monte monastery"
+   ],
+   "certeza": "exacta"
+  },
+  "644": {
+   "ids": [
+    "18216d37-8d0e-479d-83bb-0749d619f188"
+   ],
+   "nombres": [
+    "Hugo cuadro rojo marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "645": {
+   "ids": [
+    "24d998ef-382d-44fe-be6d-9c45a4857755"
+   ],
+   "nombres": [
+    "Louis estampado azul"
+   ],
+   "certeza": "exacta"
+  },
+  "646": {
+   "ids": [
+    "e5510af1-9004-4596-a682-933428fef6b0"
+   ],
+   "nombres": [
+    "Conejo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "647": {
+   "ids": [
+    "f44f2944-9885-44e7-9612-6df4e0ff88ac"
+   ],
+   "nombres": [
+    "Monastery logo letras"
+   ],
+   "certeza": "exacta"
+  },
+  "648": {
+   "ids": [
+    "9a76fa52-d6a2-4adb-94ec-50fc500635c7"
+   ],
+   "nombres": [
+    "Boss sombra"
+   ],
+   "certeza": "exacta"
+  },
+  "649": {
+   "ids": [
+    "d88af667-b153-430b-b05c-9642518bccf9"
+   ],
+   "nombres": [
+    "Boss 4 cuadros pedreria"
+   ],
+   "certeza": "exacta"
+  },
+  "651": {
+   "ids": [
+    "8f1cc915-2978-426e-9ac1-92f7e387a3dd"
+   ],
+   "nombres": [
+    "Boss cuadro rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "652": {
+   "ids": [
+    "7ab9219f-ae3b-429a-9e1a-ec504c913f2c"
+   ],
+   "nombres": [
+    "Conejo animal print"
+   ],
+   "certeza": "exacta"
+  },
+  "653": {
+   "ids": [
+    "fe1f2575-57c6-40bc-b97f-8644a8a6c541"
+   ],
+   "nombres": [
+    "Conejo estampado gucci"
+   ],
+   "certeza": "exacta"
+  },
+  "654": {
+   "ids": [
+    "5bce3137-c05e-4952-a5eb-c066dab0f3bb"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "656": {
+   "ids": [
+    "296ff160-2ad8-4630-894d-dd4ab9b1bb77"
+   ],
+   "nombres": [
+    "Conejo liso"
+   ],
+   "certeza": "exacta"
+  },
+  "657": {
+   "ids": [
+    "88c30a8a-c35d-4831-bb56-adb22649b694"
+   ],
+   "nombres": [
+    "Conejo estampado cuadritos"
+   ],
+   "certeza": "exacta"
+  },
+  "658": {
+   "ids": [
+    "1f2e0d8a-fb5c-4dac-8daa-6e2fc00ba1ad"
+   ],
+   "nombres": [
+    "Conejo animal print"
+   ],
+   "certeza": "exacta"
+  },
+  "660": {
+   "ids": [
+    "cc5c33b9-e3df-43fb-8160-3416a35c7deb"
+   ],
+   "nombres": [
+    "Conejo clásico"
+   ],
+   "certeza": "exacta"
+  },
+  "661": {
+   "ids": [
+    "e1924bcc-6276-4884-9caf-95e89ea932b4"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "662": {
+   "ids": [
+    "9575f8ca-6834-4043-ad27-a20e6063e77c"
+   ],
+   "nombres": [
+    "Conejo clásico"
+   ],
+   "certeza": "exacta"
+  },
+  "664": {
+   "ids": [
+    "a0df5195-8ce2-47db-aff2-cf71fef5c922"
+   ],
+   "nombres": [
+    "Mano corazón negra"
+   ],
+   "certeza": "exacta"
+  },
+  "665": {
+   "ids": [
+    "2f80096a-0ce4-4e98-8198-c4e69e44d5db"
+   ],
+   "nombres": [
+    "Conejo estampado letras"
+   ],
+   "certeza": "exacta"
+  },
+  "667": {
+   "ids": [
+    "86fc7b37-c7d6-441d-bb73-1eca54dc5ad1"
+   ],
+   "nombres": [
+    "Conejo degrade negro"
+   ],
+   "certeza": "exacta"
+  },
+  "668": {
+   "ids": [
+    "4ad9c639-07e1-4fd5-bb29-3ff56fa58075"
+   ],
+   "nombres": [
+    "Mano corazón"
+   ],
+   "certeza": "exacta"
+  },
+  "669": {
+   "ids": [
+    "fa33dae0-7d28-4f1e-b700-81d2c0796f87"
+   ],
+   "nombres": [
+    "Hugo logo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "672": {
+   "ids": [
+    "0f339a77-562c-4a72-ad60-8da0bc32f788"
+   ],
+   "nombres": [
+    "Conejo degrade"
+   ],
+   "certeza": "exacta"
+  },
+  "674": {
+   "ids": [
+    "1fab6f4a-f47a-4fc5-91d9-214fa83a75bd"
+   ],
+   "nombres": [
+    "Camiseta marfil Psycho Bunny cuadro azul"
+   ],
+   "certeza": "exacta"
+  },
+  "675": {
+   "ids": [
+    "1933d96e-9dec-482f-808b-e52b54251fca"
+   ],
+   "nombres": [
+    "Boss emblemas"
+   ],
+   "certeza": "exacta"
+  },
+  "682": {
+   "ids": [
+    "17f4b7de-d8cd-4a91-af49-ae0a6ac6c31d"
+   ],
+   "nombres": [
+    "Emotion Jesús"
+   ],
+   "certeza": "exacta"
+  },
+  "683": {
+   "ids": [
+    "33e1fa51-bf0f-474a-aeae-b05b649c1a14"
+   ],
+   "nombres": [
+    "Nike Jordan marfi"
+   ],
+   "certeza": "exacta"
+  },
+  "684": {
+   "ids": [
+    "3fdb734a-1b38-4bfc-a38a-787446e5843d"
+   ],
+   "nombres": [
+    "Emotion negra Jesús"
+   ],
+   "certeza": "exacta"
+  },
+  "685": {
+   "ids": [
+    "4178649d-45fc-4be9-aa01-29218c37b82a"
+   ],
+   "nombres": [
+    "Alto relieve marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "686": {
+   "ids": [
+    "f25d4000-b78b-418b-8bc9-8184880a02c9"
+   ],
+   "nombres": [
+    "Conejo corrugado"
+   ],
+   "certeza": "exacta"
+  },
+  "687": {
+   "ids": [
+    "9e3244d8-967d-490d-8328-45cce77c4f24"
+   ],
+   "nombres": [
+    "Caja conejitos"
+   ],
+   "certeza": "exacta"
+  },
+  "689": {
+   "ids": [
+    "ff6f6018-bed4-410f-af6c-2dbf681d4531"
+   ],
+   "nombres": [
+    "Hugo cuadros negras"
+   ],
+   "certeza": "exacta"
+  },
+  "690": {
+   "ids": [
+    "fbae05b5-f7b7-43b4-b47f-452675379999"
+   ],
+   "nombres": [
+    "Rey nuevo negra"
+   ],
+   "certeza": "exacta"
+  },
+  "691": {
+   "ids": [
+    "8484f2a6-ed46-4783-a386-7a1ebb27b264"
+   ],
+   "nombres": [
+    "Rey nuevo"
+   ],
+   "certeza": "exacta"
+  },
+  "692": {
+   "ids": [
+    "1fe9e4da-5c90-4582-b442-a45c26a67fd8"
+   ],
+   "nombres": [
+    "Negra cuadro rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "693": {
+   "ids": [
+    "4199ab46-9953-423b-bcab-887155d978fa"
+   ],
+   "nombres": [
+    "UND Jesús"
+   ],
+   "certeza": "exacta"
+  },
+  "694": {
+   "ids": [
+    "606869cd-204d-468a-9d4f-805906aa8b60"
+   ],
+   "nombres": [
+    "Armani"
+   ],
+   "certeza": "exacta"
+  },
+  "695": {
+   "ids": [
+    "d6aecdae-a401-4f6c-bc7c-7f6269724e26"
+   ],
+   "nombres": [
+    "Armani marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "696": {
+   "ids": [
+    "39ff932d-3ebe-4d7c-b76c-f011d6a35eaf"
+   ],
+   "nombres": [
+    "Conejo logo lineas"
+   ],
+   "certeza": "exacta"
+  },
+  "697": {
+   "ids": [
+    "c80abb7b-4ce1-435c-a3ef-9b3af1817759"
+   ],
+   "nombres": [
+    "Boss clásica azul"
+   ],
+   "certeza": "exacta"
+  },
+  "698": {
+   "ids": [
+    "d1d1aab3-1a5c-4cb6-84c1-c47d1b2ef81b"
+   ],
+   "nombres": [
+    "Boss logo amarillo"
+   ],
+   "certeza": "exacta"
+  },
+  "699": {
+   "ids": [
+    "4615f9be-6937-4e13-8f6e-b6707d4e67a1"
+   ],
+   "nombres": [
+    "Armani azul"
+   ],
+   "certeza": "exacta"
+  },
+  "700": {
+   "ids": [
+    "f2179ab7-d9ec-4926-a651-ff819a8cdd4c"
+   ],
+   "nombres": [
+    "Estrellas"
+   ],
+   "certeza": "exacta"
+  },
+  "701": {
+   "ids": [
+    "e8ec7681-86ee-42fc-973f-ade7be25ca7c"
+   ],
+   "nombres": [
+    "Monastery pedreria negra"
+   ],
+   "certeza": "exacta"
+  },
+  "702": {
+   "ids": [
+    "8d67204f-efed-425a-a035-9fcabd183235"
+   ],
+   "nombres": [
+    "Jesús marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "703": {
+   "ids": [
+    "befb8287-2c19-4984-b081-5cf959754ef3"
+   ],
+   "nombres": [
+    "Polo marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "704": {
+   "ids": [
+    "e1d01641-8f5c-47cd-88ae-f945a4b612ae"
+   ],
+   "nombres": [
+    "Polo rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "705": {
+   "ids": [
+    "ed50d60e-ecd6-4f6c-8f74-380b58114c7e"
+   ],
+   "nombres": [
+    "Polo azul"
+   ],
+   "certeza": "exacta"
+  },
+  "706": {
+   "ids": [
+    "dc65f908-4050-42cf-9b57-dea021ceba0c"
+   ],
+   "nombres": [
+    "Polo negra"
+   ],
+   "certeza": "exacta"
+  },
+  "707": {
+   "ids": [
+    "56458164-3708-42e2-9b29-a9f77bb04894"
+   ],
+   "nombres": [
+    "Boss roja"
+   ],
+   "certeza": "exacta"
+  },
+  "708": {
+   "ids": [
+    "06fd0a51-532d-455d-a90b-efa891fc4b4b"
+   ],
+   "nombres": [
+    "Hugo roja"
+   ],
+   "certeza": "exacta"
+  },
+  "709": {
+   "ids": [
+    "f0c48e45-a395-46b6-a76e-0a408fbd0de5"
+   ],
+   "nombres": [
+    "Firma negra"
+   ],
+   "certeza": "exacta"
+  },
+  "710": {
+   "ids": [
+    "627cfdbe-a553-4207-849a-f9e84314f05b"
+   ],
+   "nombres": [
+    "Niño rezando"
+   ],
+   "certeza": "exacta"
+  },
+  "711": {
+   "ids": [
+    "098fb65e-5a62-46af-b36e-5015a006f55f"
+   ],
+   "nombres": [
+    "Conejo animal print beige"
+   ],
+   "certeza": "exacta"
+  },
+  "712": {
+   "ids": [
+    "84376c4c-e718-4eb9-a13e-297f1f9d3f27"
+   ],
+   "nombres": [
+    "Conejo floral"
+   ],
+   "certeza": "exacta"
+  },
+  "713": {
+   "ids": [
+    "3ad713ed-e4b0-43cf-a916-2c543d9e9893"
+   ],
+   "nombres": [
+    "Conejo bordado"
+   ],
+   "certeza": "exacta"
+  },
+  "714": {
+   "ids": [
+    "7f742aca-a178-47b6-aee2-3dfce37a4bc1"
+   ],
+   "nombres": [
+    "Conejo beige bordado"
+   ],
+   "certeza": "exacta"
+  },
+  "715": {
+   "ids": [
+    "929b219f-e686-4f3e-879d-3f0694c0214d"
+   ],
+   "nombres": [
+    "Baloncesto"
+   ],
+   "certeza": "exacta"
+  },
+  "716": {
+   "ids": [
+    "b236166f-9b28-4e2a-9ca2-d8fd9153bc8e"
+   ],
+   "nombres": [
+    "Mano roja"
+   ],
+   "certeza": "exacta"
+  },
+  "717": {
+   "ids": [
+    "5e145db7-0083-4542-9bf8-462e50ef5283"
+   ],
+   "nombres": [
+    "369"
+   ],
+   "certeza": "exacta"
+  },
+  "718": {
+   "ids": [
+    "ea6abca3-bb82-41c6-abbd-2ab9f67d1b26"
+   ],
+   "nombres": [
+    "UND astronauta"
+   ],
+   "certeza": "exacta"
+  },
+  "719": {
+   "ids": [
+    "a3c0e41e-6c5c-4a65-8bc3-f6c96d12dd32"
+   ],
+   "nombres": [
+    "Angeles"
+   ],
+   "certeza": "exacta"
+  },
+  "720": {
+   "ids": [
+    "ffedf4d8-4d00-42a4-b501-58493c4efa41"
+   ],
+   "nombres": [
+    "Luz cruz"
+   ],
+   "certeza": "exacta"
+  },
+  "721": {
+   "ids": [
+    "fda946c0-b1c1-4a75-b3d9-e6477c3b6268"
+   ],
+   "nombres": [
+    "corona"
+   ],
+   "certeza": "exacta"
+  },
+  "722": {
+   "ids": [
+    "e3cea2a9-436f-4bc0-a5ec-a0dcd19090e6"
+   ],
+   "nombres": [
+    "Circulo"
+   ],
+   "certeza": "exacta"
+  },
+  "723": {
+   "ids": [
+    "d6baf12c-f9a2-4bc7-b913-524e69a90017"
+   ],
+   "nombres": [
+    "S.t niña"
+   ],
+   "certeza": "exacta"
+  },
+  "724": {
+   "ids": [
+    "1c7e572c-53a8-4766-b093-d6e93fe22e57"
+   ],
+   "nombres": [
+    "Yout"
+   ],
+   "certeza": "exacta"
+  },
+  "725": {
+   "ids": [
+    "f76b80d1-7c05-45b5-9367-5d8e64de57d3"
+   ],
+   "nombres": [
+    "Tornasol"
+   ],
+   "certeza": "exacta"
+  },
+  "726": {
+   "ids": [
+    "7c525aec-2467-45f8-a1a6-e499db28a8a9"
+   ],
+   "nombres": [
+    "Firma roja"
+   ],
+   "certeza": "exacta"
+  },
+  "727": {
+   "ids": [
+    "bd0b44fb-40ec-45dc-8b93-6b26a63063f2"
+   ],
+   "nombres": [
+    "Conejo malla"
+   ],
+   "certeza": "exacta"
+  },
+  "728": {
+   "ids": [
+    "e0eb685b-057e-4255-8cb7-f87f5b9cfef5"
+   ],
+   "nombres": [
+    "Dolorosa"
+   ],
+   "certeza": "exacta"
+  },
+  "729": {
+   "ids": [
+    "6717287f-90e2-4f5f-a095-9077067ed172"
+   ],
+   "nombres": [
+    "Niño rezando negro"
+   ],
+   "certeza": "exacta"
+  },
+  "730": {
+   "ids": [
+    "fe02e011-ea59-4fa0-b8ea-c30aeb5cf7e3"
+   ],
+   "nombres": [
+    "Caja azul"
+   ],
+   "certeza": "exacta"
+  },
+  "731": {
+   "ids": [
+    "93b560b6-af1b-47cb-8532-82a6d5a91432"
+   ],
+   "nombres": [
+    "Bordada azul"
+   ],
+   "certeza": "exacta"
+  },
+  "732": {
+   "ids": [
+    "e7a31e8a-32a7-4535-be43-e4db19c5ca89"
+   ],
+   "nombres": [
+    "Bordada nega"
+   ],
+   "certeza": "exacta"
+  },
+  "733": {
+   "ids": [
+    "30720cd5-bfa8-4f2f-98e6-78eefa2f8467"
+   ],
+   "nombres": [
+    "Conejo lineas"
+   ],
+   "certeza": "exacta"
+  }
+ },
+ "sin_vinculo": {},
+ "probables_sin_confirmar": {},
+ "posibles_duplicados_en_catalogo": [
+  [
+   133,
+   617
+  ],
+  [
+   410,
+   412
+  ],
+  [
+   36,
+   495
+  ]
+ ],
+ "productos_proveedor_no_en_catalogo": {
+  "9302cbe3-7965-4649-b3e9-b0d904c25da5": "Boss bordada pedreria negra",
+  "7c49a2b9-9849-4df5-bf47-9a3978fe2df1": "Camiseta oversize blanca Undergold logo espalda",
+  "a1603e57-28e9-4a48-a1c7-20ab1e6b75fe": "Conejo vaquita"
+ },
+ "retiradas": {
+  "9": {
+   "nombre": "Escudo C blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "16": {
+   "nombre": "Emblema negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "20": {
+   "nombre": "Escudo C negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "23": {
+   "nombre": "UND letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "25": {
+   "nombre": "Niña negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "30": {
+   "nombre": "Cuadro ángeles negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "31": {
+   "nombre": "Angelitos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "40": {
+   "nombre": "Génesis paloma",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "41": {
+   "nombre": "UNDGLD letra roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "43": {
+   "nombre": "Ángeles blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "47": {
+   "nombre": "UND blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "58": {
+   "nombre": "Cordero",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "63": {
+   "nombre": "Dollar blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "65": {
+   "nombre": "Monograma negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "68": {
+   "nombre": "Stardust negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "107": {
+   "nombre": "Caja gris negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "112": {
+   "nombre": "Trompetas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "119": {
+   "nombre": "Franjas verde",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "129": {
+   "nombre": "Firma roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "157": {
+   "nombre": "Boxeador azul",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "248": {
+   "nombre": "Mano roja blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "266": {
+   "nombre": "Enmascarado blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "276": {
+   "nombre": "Sello spray negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "286": {
+   "nombre": "Cuadros conejo roja",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "330": {
+   "nombre": "Caja roja conejo crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "331": {
+   "nombre": "Cuadros conejo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "335": {
+   "nombre": "Vórtice negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "377": {
+   "nombre": "Ángel 369 negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "383": {
+   "nombre": "Luz cruz negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "397": {
+   "nombre": "Personaje azul negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "420": {
+   "nombre": "Ángel alas gris negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "422": {
+   "nombre": "Rectángulo rojo letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "432": {
+   "nombre": "Monja vendada corona blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "441": {
+   "nombre": "Ángel alas marfil",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "449": {
+   "nombre": "Corazón mano billete blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "455": {
+   "nombre": "Monja gesto negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "477": {
+   "nombre": "Conejo calavera brillos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "485": {
+   "nombre": "Corona alas blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "488": {
+   "nombre": "Mano granada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": []
+  },
+  "494": {
+   "nombre": "Estatua espalda negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "059e3ac7-8ebd-4d6f-a9de-cf2d214ab742"
+   ]
+  },
+  "3": {
+   "nombre": "Dollar negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c765c053-1fbf-4b79-9513-fa9a293f1323"
+   ]
+  },
+  "56": {
+   "nombre": "Sagrado C",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "27c2ebf5-4964-4929-8f71-0a8641e368fd"
+   ]
+  },
+  "57": {
+   "nombre": "Soldado",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bb760051-59eb-4d2c-9147-ed869b7d7065"
+   ]
+  },
+  "62": {
+   "nombre": "Corazón rojo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "b36a4cd5-ce8d-4609-a671-02c1ec7e7d66"
+   ]
+  },
+  "76": {
+   "nombre": "Botella negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "d31289b4-af8b-4ba3-9e40-c5f4ec2d12b3"
+   ]
+  },
+  "79": {
+   "nombre": "UND estrellas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "fbe32513-959b-44b6-9747-2928bc855ece"
+   ]
+  },
+  "87": {
+   "nombre": "UND rey león negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2ac99aea-cb68-42bf-ba8e-682d1ddfc4fa"
+   ]
+  },
+  "125": {
+   "nombre": "Franja roja negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4d407d94-78d8-472d-9c43-dff74872c895"
+   ]
+  },
+  "133": {
+   "nombre": "Conejo pedrería blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
+   ]
+  },
+  "151": {
+   "nombre": "Ángel oración crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "048a55ef-3b33-48a9-b4d1-d63aac16b6bb"
+   ]
+  },
+  "181": {
+   "nombre": "Rosa dorada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f1e95645-31de-49fb-95aa-386a7b87f65e"
+   ]
+  },
+  "241": {
+   "nombre": "Letras desgastadas blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3e3d08f2-6c37-4e6b-a8d6-02d2455d0b48"
+   ]
+  },
+  "249": {
+   "nombre": "Diosa negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4bff185b-6151-4179-a086-5366324257cc"
+   ]
+  },
+  "309": {
+   "nombre": "Letras vertical negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "640449d0-677e-4221-a05b-f053f87e75bd"
+   ]
+  },
+  "332": {
+   "nombre": "Letras vertical verde",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "0598a2bf-4bd5-4cd7-b2c9-22bc565147e8"
+   ]
+  },
+  "337": {
+   "nombre": "Abanico blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2c979d90-2e74-44f6-a52e-7c234dc65d2f"
+   ]
+  },
+  "339": {
+   "nombre": "Arcángel negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c8776674-d0c4-48be-bdbc-01bba72cc040"
+   ]
+  },
+  "366": {
+   "nombre": "Ángeles dorados negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3543926a-9bbc-49f8-a2e1-60a1bd6d964e"
+   ]
+  },
+  "379": {
+   "nombre": "Rey abanico negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "fd8d60f4-b110-40cc-8b08-188039a44950"
+   ]
+  },
+  "381": {
+   "nombre": "Calvo azul negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "d18825f8-b126-4ff9-9bce-fc6a17141fb6"
+   ]
+  },
+  "405": {
+   "nombre": "Letras rojas repetidas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4494fca7-c3ac-43ee-a48c-eb32ee5b1bcf"
+   ]
+  },
+  "408": {
+   "nombre": "Rayas horizontales blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bac885c9-b0c5-40ad-943a-7a0eaebe0b09"
+   ]
+  },
+  "418": {
+   "nombre": "Calavera gorra llamas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "53d6ee0d-abb0-4b2a-9773-d2cbdcbca10e"
+   ]
+  },
+  "429": {
+   "nombre": "Virgen manto dorado negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "94712dad-c0d6-43c1-8250-f6aa55d4bcd7"
+   ]
+  },
+  "439": {
+   "nombre": "Conejo dálmata puntos negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "32b7c4c7-87af-49a3-ac98-db0d743900a4",
+    "1166cfa7-dd3d-4366-9d79-ff4ad03f2d5e"
+   ]
+  },
+  "444": {
+   "nombre": "Cuadros azules letras negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "01011dc5-0d3e-4f23-adf4-cd584305092a"
+   ]
+  },
+  "454": {
+   "nombre": "Monja gesto blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "6fb298f5-6b01-4fb0-8654-6bb8b94a7c60"
+   ]
+  },
+  "492": {
+   "nombre": "Calavera dorada crema",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "c08f5fd3-b76c-4804-a5cb-69f40cdd4ba3"
+   ]
+  },
+  "504": {
+   "nombre": "Samurái espalda negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f397007c-b18f-4387-af7b-68000a168189"
+   ]
+  },
+  "510": {
+   "nombre": "Conejo calavera blanco negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "b1b90181-3814-4a37-9b0b-0377eda2b8ef"
+   ]
+  },
+  "511": {
+   "nombre": "Ángel espada negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "409506b6-56b2-49fb-9ac5-56e711b6ccbc"
+   ]
+  },
+  "514": {
+   "nombre": "Ángel niño negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "baef2dd3-bcdf-4d5a-97b4-c6080ff4d457"
+   ]
+  },
+  "617": {
+   "nombre": "Conejo líneas",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f2ad6fd6-bcab-40dd-b65e-9bd81f5f775c"
+   ]
+  },
+  "618": {
+   "nombre": "Conejo estrellas",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bdddf033-23a3-4c6a-ae01-82f6553f9bad"
+   ]
+  },
+  "626": {
+   "nombre": "Emotion niño flecha",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "3dd64212-69ef-4ae1-80d9-972610b2dab3"
+   ]
+  },
+  "630": {
+   "nombre": "Letras bajando negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "39775954-9c83-412a-80da-3229f1dd7897"
+   ]
+  },
+  "35": {
+   "nombre": "Corazón rojo blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "bb27b095-47e5-4718-92d5-aaf9e2067b4e"
+   ]
+  },
+  "39": {
+   "nombre": "Génesis PT3",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2914abd2-d8c8-4696-b90f-6b0fcacab1ec"
+   ]
+  },
+  "75": {
+   "nombre": "Botella blanca",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "f3416ccf-76d7-4f3a-b5ee-19f91f60195d"
+   ]
+  },
+  "78": {
+   "nombre": "Clásica cursiva negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "7ca73831-56de-41b2-bd82-89cf00b0c4d8"
+   ]
+  },
+  "113": {
+   "nombre": "Cuadros negros",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "910bc9b3-2e07-4d1f-bc2c-4f9305159450"
+   ]
+  },
+  "308": {
+   "nombre": "Firma tono negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2a3c0709-77f6-41a5-af09-eb2b05bb86aa"
+   ]
+  },
+  "369": {
+   "nombre": "Pistola catedral negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "2838903d-d373-4371-a268-cd046c6acf98"
+   ]
+  },
+  "387": {
+   "nombre": "Colores franjas negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "20327ca0-b40b-49b7-900d-cf523ecd609e"
+   ]
+  },
+  "456": {
+   "nombre": "Monja vendada corona negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "8bd3c814-ec56-4ec5-9229-1face2744dc1"
+   ]
+  },
+  "503": {
+   "nombre": "Ángeles espalda negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "4ac923af-0ea2-4274-bacd-81875c49bbfe"
+   ]
+  },
+  "505": {
+   "nombre": "Ángeles círculo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "812026f3-531e-4796-ac6b-15f16723a874"
+   ]
+  },
+  "623": {
+   "nombre": "Camuflada",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "9767d9f3-6887-4c5f-8d83-6960c3bf7446"
+   ]
+  },
+  "659": {
+   "nombre": "Conejo Gucci negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "6f52b04a-4fb6-4ffa-80b0-6229b1d27030"
+   ]
+  },
+  "663": {
+   "nombre": "Hugo logo rojo negra",
+   "motivo": "ya no aparece en el proveedor",
+   "ids": [
+    "92197fad-5418-44a2-8a2d-9c458b709ea5"
+   ]
+  },
+  "5": {
+   "nombre": "Ticket negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "596c4d59-688c-4cb7-8ce0-9c5515aa4e7d"
+   ]
+  },
+  "7": {
+   "nombre": "Logo pecho azul",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "20cb62d5-4de6-44d9-b9d6-749ed93a9a1c"
+   ]
+  },
+  "10": {
+   "nombre": "Cuadro ángel blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "90f325d6-f22b-40df-bf6e-d118ce5fdd46"
+   ]
+  },
+  "11": {
+   "nombre": "Conejo bordado pedrería",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "0d16ba45-dbad-45a0-bb3d-094bae63683b"
+   ]
+  },
+  "59": {
+   "nombre": "369 fuego",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "c363fb90-9e1a-43a9-ba3f-d4d439f1ec44"
+   ]
+  },
+  "111": {
+   "nombre": "Conejo tornasol",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "e115eea5-2ed1-48d9-badf-eaf5e61574c4"
+   ]
+  },
+  "115": {
+   "nombre": "Conejo malla",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "6a9c53d0-1f58-4628-9d0b-011b5d528bea"
+   ]
+  },
+  "117": {
+   "nombre": "Caja azul negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "e79a9e64-2ad6-479f-a4c4-62a4fb07aad4"
+   ]
+  },
+  "131": {
+   "nombre": "Motos negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "68457dfb-6b7a-401d-a77f-171aacc09b19"
+   ]
+  },
+  "139": {
+   "nombre": "Atlas negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "de289fda-62ea-46d2-b608-747b9742851e"
+   ]
+  },
+  "167": {
+   "nombre": "Cuadro ángeles negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "b70dc2c0-d7c6-4062-8252-46d0ea8ddc00"
+   ]
+  },
+  "220": {
+   "nombre": "Número 369 negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "bb844303-475d-46e5-9fa4-4bedeab7f2f0"
+   ]
+  },
+  "222": {
+   "nombre": "Escudo US roja",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "42f237ea-f958-4c04-8981-58d169fd3deb"
+   ]
+  },
+  "228": {
+   "nombre": "Conejo brillo negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "4401a312-0843-44f0-9d66-bd1cef322387"
+   ]
+  },
+  "245": {
+   "nombre": "León blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "eb4bd0ac-bc95-45b5-92ae-8b2a877ed465"
+   ]
+  },
+  "296": {
+   "nombre": "Rostro barra roja negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "c05350b7-9a98-4ca9-ae3e-91d792dc9ed8"
+   ]
+  },
+  "297": {
+   "nombre": "Línea gris blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "4c084950-06e2-4e89-9d3e-dda9d4d93135"
+   ]
+  },
+  "304": {
+   "nombre": "Letras suaves negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "36baa275-06e8-4ff2-aacf-a041304e95e4"
+   ]
+  },
+  "312": {
+   "nombre": "Cursiva espalda crema",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "8c117ff7-ae32-44e7-bc00-9f02eb4e147e"
+   ]
+  },
+  "319": {
+   "nombre": "Cielo azul negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "9aef90f0-91a9-417d-befd-36a427641433"
+   ]
+  },
+  "346": {
+   "nombre": "Tres ángeles blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "1ebc64ba-87d2-40aa-94fe-e655870c17b1"
+   ]
+  },
+  "351": {
+   "nombre": "Cena fuego negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "af1dd4b3-2e09-4f39-8535-4bb29eb41679"
+   ]
+  },
+  "353": {
+   "nombre": "Astronauta negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "162eecc2-cafa-4086-9acb-762e2f2807a2"
+   ]
+  },
+  "362": {
+   "nombre": "Caja roja logo negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "13e26bd1-0228-45c3-81ba-2d126d4e7ea8"
+   ]
+  },
+  "374": {
+   "nombre": "Iglesia ángeles negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "a05bb335-a192-43df-9090-7111243255fb"
+   ]
+  },
+  "400": {
+   "nombre": "Conejo liso negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "52f6aff0-72be-43fd-aa86-7b6cdb1e374e"
+   ]
+  },
+  "410": {
+   "nombre": "Camuflado cuadro blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "349b45bf-bb14-4284-abc1-0095c2e93c00"
+   ]
+  },
+  "412": {
+   "nombre": "Cuatro cuadros azules blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "349b45bf-bb14-4284-abc1-0095c2e93c00"
+   ]
+  },
+  "430": {
+   "nombre": "Caballito alado negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "d3c34e87-7843-4d15-930f-2825a76b7edb"
+   ]
+  },
+  "431": {
+   "nombre": "Conejo calavera tornasol dorado negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "c42c31b9-c1df-478b-8400-6105bcda3d92"
+   ]
+  },
+  "440": {
+   "nombre": "Conejo calavera círculo tono negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "aa3e16fe-57c2-40b7-a6fc-f9c4e24bf56f"
+   ]
+  },
+  "442": {
+   "nombre": "Firma roja negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "afc15f91-3f74-42db-a65c-d68aaffc2fb2"
+   ]
+  },
+  "450": {
+   "nombre": "Conejo calavera dorado simple negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "2c583936-d5b2-4ae2-a130-6d561daa81e1"
+   ]
+  },
+  "467": {
+   "nombre": "Conejo relieve negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "fedc6179-066a-40c7-830c-f172fe603539"
+   ]
+  },
+  "483": {
+   "nombre": "Ángel dorado blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "d4dfb0b0-7d96-45f8-b0f5-bc2118e3cbc5"
+   ]
+  },
+  "498": {
+   "nombre": "Casco espalda negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "a9a03094-0909-4c65-b094-5eef9711e03d"
+   ]
+  },
+  "516": {
+   "nombre": "Boss rayas negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "77f84e63-dd3b-47be-9059-74e2037a6292"
+   ]
+  },
+  "624": {
+   "nombre": "Bordada total",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "d2fcf995-4199-4aa1-8fbf-2fcba2a54f49"
+   ]
+  },
+  "637": {
+   "nombre": "Conejo marfil",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "9cf07f37-de8b-4880-86e0-e67315d52dd9"
+   ]
+  },
+  "650": {
+   "nombre": "Hugo labios negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "40e77a44-28d3-4fe6-beab-691b51992f0f"
+   ]
+  },
+  "655": {
+   "nombre": "Conejo clásico marfil",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "09610e33-8d87-4954-8356-bae48700b633"
+   ]
+  },
+  "666": {
+   "nombre": "Conejo estrellas negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "e570bd2c-982f-4e8c-a158-5f66a1938959"
+   ]
+  },
+  "670": {
+   "nombre": "Undergold pedrería negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "fd44f591-52a3-4de4-9f72-e5832d683fcd"
+   ]
+  },
+  "671": {
+   "nombre": "Boss bordada roja",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "b1b15a06-dd81-47e3-b1ca-d72735f81b26"
+   ]
+  },
+  "673": {
+   "nombre": "Nike Jordan negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "8c95628e-40a1-4462-94f0-c29c4f6640af"
+   ]
+  },
+  "676": {
+   "nombre": "Niño ángel blanca",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "6e2d453b-4e59-423e-a91b-44485a01abc4"
+   ]
+  },
+  "688": {
+   "nombre": "Psycho Bunny conejo azul claro negra",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "22717a90-ceab-4a3c-8f55-27c43ab14b97"
+   ]
+  }
+ },
+ "retiradas_mujer": {
+  "534": {
+   "nombre": "Karl logo marfil",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "540": {
+   "nombre": "Top Clemont logo C blanca",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "547": {
+   "nombre": "Undergold letras dobles negra",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "567": {
+   "nombre": "Monastery dos letras negra",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "571": {
+   "nombre": "Hugo cuadrito y línea roja negra",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "581": {
+   "nombre": "Undergold estrella roja",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "598": {
+   "nombre": "Clemont lunares blanca",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "599": {
+   "nombre": "Undergold letras espalda blanca",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "610": {
+   "nombre": "Monastery caja pedrería roja",
+   "motivo": "ya no aparece en el proveedor"
+  },
+  "613": {
+   "nombre": "Karl bordado negro blanca",
+   "motivo": "ya no aparece en el proveedor"
+  }
+ },
+ "refs_mujer": {
+  "517": {
+   "ids": [
+    "569a1ad6-c6bd-46de-9006-cb54b47e9d14"
+   ],
+   "nombres": [
+    "Undergold cáliz"
+   ]
+  },
+  "518": {
+   "ids": [
+    "5dac0cdd-eaf5-4ea5-945c-7d5a9a4ef319"
+   ],
+   "nombres": [
+    "Crop top blanco Psycho Bunny pedrería"
+   ]
+  },
+  "519": {
+   "ids": [
+    "1cd097ed-ef65-4aab-b1e9-a1b462a6ad90"
+   ],
+   "nombres": [
+    "Crop top blanco Diesel logo rojo"
+   ]
+  },
+  "520": {
+   "ids": [
+    "aabb0d25-5f06-43ac-a7b8-6072285f4026"
+   ],
+   "nombres": [
+    "Crop top negro Monastery logo relieve"
+   ]
+  },
+  "521": {
+   "ids": [
+    "13fd9a4a-2cb1-444d-8f49-b0600f321744"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold cáliz"
+   ]
+  },
+  "522": {
+   "ids": [
+    "4dc02567-481a-4367-a437-a81cf59dbf61"
+   ],
+   "nombres": [
+    "Crop top negro Undergold logo UG"
+   ]
+  },
+  "523": {
+   "ids": [
+    "2fc9a17d-f055-4671-b9d6-a25c08fc0017"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold cruz"
+   ]
+  },
+  "524": {
+   "ids": [
+    "1760bae8-c029-4864-b5a9-6ecbdde8620e"
+   ],
+   "nombres": [
+    "Crop top negro Undergold Helios"
+   ]
+  },
+  "525": {
+   "ids": [
+    "b1e14ebf-e3cd-4a45-a4bb-237c12f3b72e"
+   ],
+   "nombres": [
+    "Crop top blanco Monastery letras contorno"
+   ]
+  },
+  "526": {
+   "ids": [
+    "647cd527-9956-464a-9ba5-c7332f00f9af"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold siluetas"
+   ]
+  },
+  "527": {
+   "ids": [
+    "1c3027c2-66c4-4b63-9fff-832a73bbe560"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold Helios colores"
+   ]
+  },
+  "528": {
+   "ids": [
+    "bfc63e30-ecd6-4b52-84c7-450374b7f53a"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold grafiti"
+   ]
+  },
+  "529": {
+   "ids": [
+    "639ecbcc-2c06-4e76-8c0c-b103f9382cfc"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold logo UG"
+   ]
+  },
+  "530": {
+   "ids": [
+    "0235c822-80e6-4dfe-a7f5-78af3906ba47"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold 369"
+   ]
+  },
+  "531": {
+   "ids": [
+    "60763879-e5bd-42e0-bf9f-3964ba73ad79"
+   ],
+   "nombres": [
+    "Crop top negro Psycho Bunny conejo"
+   ]
+  },
+  "532": {
+   "ids": [
+    "a3019b5d-3e81-4f23-b3ac-e8dfa657504b"
+   ],
+   "nombres": [
+    "Crop top negro Boss letras rojas"
+   ]
+  },
+  "533": {
+   "ids": [
+    "558ec0b2-6f6e-4d82-a7b9-0dc925520f48"
+   ],
+   "nombres": [
+    "Crop top blanco Psycho Bunny firma azul"
+   ]
+  },
+  "535": {
+   "ids": [
+    "4bfe579c-f2d1-4745-a125-9cf262f9dc99"
+   ],
+   "nombres": [
+    "Crop top negro Undergold rostro"
+   ]
+  },
+  "536": {
+   "ids": [
+    "e2629f2f-0dda-40d7-aabb-49c3dd95653c"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold rostro"
+   ]
+  },
+  "537": {
+   "ids": [
+    "abbc480c-2b9d-4874-b515-46096b482f07"
+   ],
+   "nombres": [
+    "Crop top blanco Undergold logo UG tonal"
+   ]
+  },
+  "538": {
+   "ids": [
+    "c7f8f00c-176b-4fe9-a6fe-9b312607d9bd"
+   ],
+   "nombres": [
+    "Crop top blanco Psycho Bunny conejos azules"
+   ]
+  },
+  "539": {
+   "ids": [
+    "855db0e9-6b10-42a2-b5fd-4ee8f82ec8fe"
+   ],
+   "nombres": [
+    "Crop top negro Psycho Bunny firma blanca"
+   ]
+  },
+  "541": {
+   "ids": [
+    "dcfc9c17-c9b3-46c1-ad8f-235b964ed983"
+   ],
+   "nombres": [
+    "Crop top negro Psycho Bunny conejos blancos"
+   ]
+  },
+  "542": {
+   "ids": [
+    "ddd40f36-1d01-46ad-89d5-6a8ac9d09a9b"
+   ],
+   "nombres": [
+    "Camiseta dama Calvin klein"
+   ]
+  },
+  "543": {
+   "ids": [
+    "d80479e2-e7ee-4fa2-8197-d34b6ab46f59"
+   ],
+   "nombres": [
+    "UNDEGOLD  Clásica letras a bajo"
+   ]
+  },
+  "544": {
+   "ids": [
+    "40e377fc-b984-45c2-b515-9a9c70ada16d"
+   ],
+   "nombres": [
+    "UNDERGOLD  negra clasica  letras a bajo"
+   ]
+  },
+  "545": {
+   "ids": [
+    "21e44245-e322-4d6d-b3d5-bd2133470e6f"
+   ],
+   "nombres": [
+    "UNDERGOLD Clásica blanco"
+   ]
+  },
+  "546": {
+   "ids": [
+    "f4b220c8-2a25-4bc3-9db7-9927792d665f"
+   ],
+   "nombres": [
+    "UNDERGOLD Clásica negro"
+   ]
+  },
+  "548": {
+   "ids": [
+    "7adacca6-b442-4007-9070-76a132ed1346"
+   ],
+   "nombres": [
+    "UNDERGOLD  blanca letra negra"
+   ]
+  },
+  "549": {
+   "ids": [
+    "2d53b168-cff6-4cd6-af5f-4370fde25378"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca letras dobles"
+   ]
+  },
+  "550": {
+   "ids": [
+    "69e49050-5c79-415e-9ecc-aea17e2dc996"
+   ],
+   "nombres": [
+    "UNDERGOLD cruz"
+   ]
+  },
+  "551": {
+   "ids": [
+    "34266428-b97a-4204-ab73-52b586192be9"
+   ],
+   "nombres": [
+    "Karl de muñeco"
+   ]
+  },
+  "552": {
+   "ids": [
+    "97a00a6e-6c76-4dd5-8ab5-e4aec4dbf3da"
+   ],
+   "nombres": [
+    "UNDERGOLD Clásica negra letras a bajo blancas"
+   ]
+  },
+  "553": {
+   "ids": [
+    "c4329c70-3a6b-4aea-b902-6586c8641a69"
+   ],
+   "nombres": [
+    "UNDERGOLD negro grafiti"
+   ]
+  },
+  "554": {
+   "ids": [
+    "9d609c52-4602-426f-b79e-c3a508c48e37"
+   ],
+   "nombres": [
+    "UNDERGOLD cruz UNG 369"
+   ]
+  },
+  "555": {
+   "ids": [
+    "35786617-c967-46bf-a5c5-ea4185bd5476"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca letra gris 369"
+   ]
+  },
+  "556": {
+   "ids": [
+    "b5c84699-5078-476e-9063-61a28b03c60a"
+   ],
+   "nombres": [
+    "UNDERGOLD blanca letras Gold en rojo"
+   ]
+  },
+  "557": {
+   "ids": [
+    "499e5293-a7ae-4b34-b544-7388b667f333"
+   ],
+   "nombres": [
+    "Monastery lluvia de pedrería"
+   ]
+  },
+  "558": {
+   "ids": [
+    "31ef5ace-941b-4f7b-a90d-4a93620a20c6"
+   ],
+   "nombres": [
+    "Monastery gris oscuro pedrería"
+   ]
+  },
+  "559": {
+   "ids": [
+    "8ee775ff-ef68-4849-9f22-f4628d85a30f"
+   ],
+   "nombres": [
+    "Monastery roja"
+   ]
+  },
+  "560": {
+   "ids": [
+    "baebb1a5-8c7f-4157-86e1-885a9fbc47ee"
+   ],
+   "nombres": [
+    "Hugo marfil cuadrito y linea roja"
+   ]
+  },
+  "561": {
+   "ids": [
+    "f78f0ba3-dc4a-41d9-9fff-d0e875563f2b"
+   ],
+   "nombres": [
+    "Monastery rayas y pedreria roja"
+   ]
+  },
+  "562": {
+   "ids": [
+    "0afb9f60-be12-471e-b14b-0802d7c874bd"
+   ],
+   "nombres": [
+    "Monastery rayas y pedreria negra"
+   ]
+  },
+  "563": {
+   "ids": [
+    "4ab2ad72-13ba-4731-9b94-0d0ecf4a3393"
+   ],
+   "nombres": [
+    "Monastery blanca letras negras"
+   ]
+  },
+  "564": {
+   "ids": [
+    "96553185-cfd4-4bd8-947b-8df41b1d5f94"
+   ],
+   "nombres": [
+    "You letra azul"
+   ]
+  },
+  "565": {
+   "ids": [
+    "9573d192-1089-4df0-af6b-63d1044ca614"
+   ],
+   "nombres": [
+    "Clemont copa"
+   ]
+  },
+  "566": {
+   "ids": [
+    "54a6f1ad-17a4-415f-a465-8d56659f238d"
+   ],
+   "nombres": [
+    "Clemont Querubines"
+   ]
+  },
+  "568": {
+   "ids": [
+    "72bcfee1-a4ac-418f-8cb2-56340d1b8f11"
+   ],
+   "nombres": [
+    "Monastery verde"
+   ]
+  },
+  "569": {
+   "ids": [
+    "2bb895e7-7bfd-4082-905d-ba29467b9dd5"
+   ],
+   "nombres": [
+    "Calvin klein roja"
+   ]
+  },
+  "570": {
+   "ids": [
+    "91fe1e57-7e4d-4aec-827d-da9cf464bd27"
+   ],
+   "nombres": [
+    "Monastery blanca rayas negra pedreria"
+   ]
+  },
+  "572": {
+   "ids": [
+    "a83499ce-cd41-4792-aeb8-b175e667a564"
+   ],
+   "nombres": [
+    "Calvin klein gris"
+   ]
+  },
+  "573": {
+   "ids": [
+    "9907b791-c5d5-41c1-b2b2-0be34d40e6dc"
+   ],
+   "nombres": [
+    "Karl laguerfeld bordada"
+   ]
+  },
+  "574": {
+   "ids": [
+    "3245381f-91e7-4e8e-b365-e84a3e4b7887"
+   ],
+   "nombres": [
+    "Karl lagerfeld"
+   ]
+  },
+  "575": {
+   "ids": [
+    "6eae37f5-9af0-4126-849c-4c9b80b97a73"
+   ],
+   "nombres": [
+    "Karl lagerfeld bordadas"
+   ]
+  },
+  "576": {
+   "ids": [
+    "8753f138-1b67-438a-966a-bc5e65c1a95e"
+   ],
+   "nombres": [
+    "Calvin klein"
+   ]
+  },
+  "577": {
+   "ids": [
+    "86fb6e55-0e35-4682-900a-7e11df9fd14f"
+   ],
+   "nombres": [
+    "Calvin klein CK"
+   ]
+  },
+  "578": {
+   "ids": [
+    "d0519249-f790-42f0-8a64-244bf10a101a"
+   ],
+   "nombres": [
+    "Calvin klein CK"
+   ]
+  },
+  "579": {
+   "ids": [
+    "901abf3b-4202-4002-808a-943648ea8215"
+   ],
+   "nombres": [
+    "Calvin klein CK verde"
+   ]
+  },
+  "580": {
+   "ids": [
+    "b2a8bc4c-b912-474f-bbac-6aa2e358bb92"
+   ],
+   "nombres": [
+    "Karl lagerfeld bordada"
+   ]
+  },
+  "582": {
+   "ids": [
+    "5f3ec40c-c260-453f-b8ce-625b78056b06"
+   ],
+   "nombres": [
+    "Estrella gris"
+   ]
+  },
+  "583": {
+   "ids": [
+    "1e474c2d-b1b8-4eb2-9fc7-c7d517b9beb1"
+   ],
+   "nombres": [
+    "Estrella"
+   ]
+  },
+  "584": {
+   "ids": [
+    "ad9663ee-dc92-40e5-9218-10e6efd2918b"
+   ],
+   "nombres": [
+    "Karl lagerfeld verde"
+   ]
+  },
+  "585": {
+   "ids": [
+    "035f2ebb-58bf-426a-b1a7-bd6a89e73cb6"
+   ],
+   "nombres": [
+    "Calvin klein CK"
+   ]
+  },
+  "586": {
+   "ids": [
+    "2ebd72e8-6584-42c6-8a36-3e66d020a3ac"
+   ],
+   "nombres": [
+    "UNDERGOLD pedreria"
+   ]
+  },
+  "587": {
+   "ids": [
+    "74ca413f-f3f9-431d-b5fc-d798bd74cf4f"
+   ],
+   "nombres": [
+    "UNDERGOLD pedreria"
+   ]
+  },
+  "588": {
+   "ids": [
+    "5aae87a4-f414-4440-a369-71f673c6ea37"
+   ],
+   "nombres": [
+    "Calvin klein CK"
+   ]
+  },
+  "589": {
+   "ids": [
+    "666d177f-05a4-47a1-a20d-ed8618bb6573"
+   ],
+   "nombres": [
+    "Monastery M.S.T"
+   ]
+  },
+  "590": {
+   "ids": [
+    "386d3e9c-2655-4df7-9886-cc4cd67dfebf"
+   ],
+   "nombres": [
+    "Monastery M.S.T"
+   ]
+  },
+  "591": {
+   "ids": [
+    "819d7153-75b7-4235-8ef4-30355e26e2a9"
+   ],
+   "nombres": [
+    "Monastery M.S.T"
+   ]
+  },
+  "592": {
+   "ids": [
+    "02188ace-035a-485d-b8c1-2949b530f2fd"
+   ],
+   "nombres": [
+    "Monastery bordada"
+   ]
+  },
+  "593": {
+   "ids": [
+    "bb1a140d-c01a-4486-b72e-77cfb7eed629"
+   ],
+   "nombres": [
+    "Monastery bordada"
+   ]
+  },
+  "594": {
+   "ids": [
+    "1b179d3f-7667-4045-9c60-37a8f07f28d8"
+   ],
+   "nombres": [
+    "Karl caritas verde"
+   ]
+  },
+  "595": {
+   "ids": [
+    "3254c0e4-1c4d-4ff4-81e4-0d0d826f3b34"
+   ],
+   "nombres": [
+    "Karl caritas negra"
+   ]
+  },
+  "596": {
+   "ids": [
+    "514a4ee1-313f-415d-bffb-8b0183967faf"
+   ],
+   "nombres": [
+    "Karl caritas"
+   ]
+  },
+  "597": {
+   "ids": [
+    "78447774-c9c2-4dea-a6d8-2a4d14a5ffb2"
+   ],
+   "nombres": [
+    "Karl caritas gris"
+   ]
+  },
+  "600": {
+   "ids": [
+    "aa2c2e96-a59d-47da-8cfc-73c893a4a0d0"
+   ],
+   "nombres": [
+    "UNDERGOLD pedreria"
+   ]
+  },
+  "601": {
+   "ids": [
+    "6d0a761e-1b67-4b5d-862a-a941d17cf15d"
+   ],
+   "nombres": [
+    "UNDERGOLD pedreria"
+   ]
+  },
+  "602": {
+   "ids": [
+    "efb664b6-3b1e-49b4-9606-3559d061b95e"
+   ],
+   "nombres": [
+    "Clásica cursiva"
+   ]
+  },
+  "603": {
+   "ids": [
+    "1ea54adc-62c5-46a1-8314-7d44568f22e7"
+   ],
+   "nombres": [
+    "Clásica cursiva gris"
+   ]
+  },
+  "604": {
+   "ids": [
+    "e8930a05-aecf-4799-833e-3d46837e0225"
+   ],
+   "nombres": [
+    "Monastery pedreria"
+   ]
+  },
+  "605": {
+   "ids": [
+    "f5034e7c-e8be-4004-9fb6-89b7d3cf89b3"
+   ],
+   "nombres": [
+    "Monastery pedreria"
+   ]
+  },
+  "606": {
+   "ids": [
+    "c31f6505-59b9-45b6-a29d-f5c55a235e65"
+   ],
+   "nombres": [
+    "Cuatro conejos"
+   ]
+  },
+  "607": {
+   "ids": [
+    "0664a1d3-ce0d-4d6f-829e-9602b10974ef"
+   ],
+   "nombres": [
+    "Clásica letra gruesa"
+   ]
+  },
+  "608": {
+   "ids": [
+    "f39f913c-788e-4a11-84d9-0152403dc96a"
+   ],
+   "nombres": [
+    "Clásica letra gruesa gris"
+   ]
+  },
+  "609": {
+   "ids": [
+    "f7a1af8b-fd35-4b6b-af0c-47690ca5e27f"
+   ],
+   "nombres": [
+    "Monastery bordado dorado"
+   ]
+  },
+  "611": {
+   "ids": [
+    "1f3a0132-6993-432d-b699-4f4ebd1f4534"
+   ],
+   "nombres": [
+    "Monastery caja pedrería"
+   ]
+  },
+  "612": {
+   "ids": [
+    "827e815b-ddf8-47ec-ab1c-78a9885fb5ce"
+   ],
+   "nombres": [
+    "Monastery gris caja pedreria"
+   ]
+  },
+  "614": {
+   "ids": [
+    "527454e9-a09d-4c36-b2f6-19cd89cf3278"
+   ],
+   "nombres": [
+    "Conejo recuadro"
+   ]
+  },
+  "615": {
+   "ids": [
+    "b4107002-5cc4-4b52-ac91-6d61fba815eb"
+   ],
+   "nombres": [
+    "Clásica linea en letras"
+   ]
+  },
+  "616": {
+   "ids": [
+    "f10dd6b2-9946-4a28-b923-01d762d1d565"
+   ],
+   "nombres": [
+    "Hugo negra beso"
+   ]
+  },
+  "677": {
+   "ids": [
+    "07dfc47c-5682-431d-afd0-b04b1c4507a6"
+   ],
+   "nombres": [
+    "Hugo blanca beso"
+   ]
+  },
+  "678": {
+   "ids": [
+    "c0ca168b-e3e3-417e-8859-b49154072769"
+   ],
+   "nombres": [
+    "Undergol pedreria"
+   ]
+  },
+  "679": {
+   "ids": [
+    "9fd06971-c68d-47bd-9833-bdea25db8abe"
+   ],
+   "nombres": [
+    "Conejo rosado"
+   ]
+  },
+  "680": {
+   "ids": [
+    "37096b3f-ca9a-4ba8-9a5e-4ba52ad601d7"
+   ],
+   "nombres": [
+    "Conejo negro"
+   ]
+  },
+  "681": {
+   "ids": [
+    "3f96ae48-a9a5-4b66-b23d-97afb5e80414"
+   ],
+   "nombres": [
+    "Cuatro conejos negro"
+   ]
+  }
+ }
+}
