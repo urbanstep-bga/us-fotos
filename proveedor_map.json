@@ -3251,15 +3251,6 @@
    ],
    "certeza": "exacta"
   },
-  "718": {
-   "ids": [
-    "ea6abca3-bb82-41c6-abbd-2ab9f67d1b26"
-   ],
-   "nombres": [
-    "UND astronauta"
-   ],
-   "certeza": "exacta"
-  },
   "720": {
    "ids": [
     "ffedf4d8-4d00-42a4-b501-58493c4efa41"
@@ -3356,6 +3347,195 @@
    ],
    "nombres": [
     "Conejo lineas"
+   ],
+   "certeza": "exacta"
+  },
+  "734": {
+   "ids": [
+    "9f82f3ab-d005-4828-a064-f45635310fc0"
+   ],
+   "nombres": [
+    "Conejo lineas azul"
+   ],
+   "certeza": "exacta"
+  },
+  "735": {
+   "ids": [
+    "fb04e4b9-74f8-43b6-9138-effbdc905139"
+   ],
+   "nombres": [
+    "Caja gris"
+   ],
+   "certeza": "exacta"
+  },
+  "736": {
+   "ids": [
+    "263557ce-9936-4320-b010-5ac2264e00a6"
+   ],
+   "nombres": [
+    "Conejo bordado"
+   ],
+   "certeza": "exacta"
+  },
+  "737": {
+   "ids": [
+    "d11e66be-2e6b-4d41-b7d6-51ce319932e1"
+   ],
+   "nombres": [
+    "Boss pedreria"
+   ],
+   "certeza": "exacta"
+  },
+  "738": {
+   "ids": [
+    "20eb55ba-fbd2-4d27-9b82-e1e3790c7528"
+   ],
+   "nombres": [
+    "Conejo beige"
+   ],
+   "certeza": "exacta"
+  },
+  "739": {
+   "ids": [
+    "91014fd2-f478-441c-8834-900460bc8297"
+   ],
+   "nombres": [
+    "Virgen roja negra"
+   ],
+   "certeza": "exacta"
+  },
+  "740": {
+   "ids": [
+    "e3a48448-2366-4782-ac53-bfd7be79546d"
+   ],
+   "nombres": [
+    "Dolorosa en negro"
+   ],
+   "certeza": "exacta"
+  },
+  "741": {
+   "ids": [
+    "f153ab75-5174-4485-aa5c-fd7a2ffba7f9"
+   ],
+   "nombres": [
+    "Clásica negra"
+   ],
+   "certeza": "exacta"
+  },
+  "742": {
+   "ids": [
+    "a49602b9-e768-4181-9aca-e752b16c557a"
+   ],
+   "nombres": [
+    "Firma roja marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "743": {
+   "ids": [
+    "9d9d28a7-d7c3-4cde-ae1a-e8c6b323cac2"
+   ],
+   "nombres": [
+    "Hugo firma"
+   ],
+   "certeza": "exacta"
+  },
+  "744": {
+   "ids": [
+    "f9bbdd34-3f1d-421a-9d5b-985124cf92cc"
+   ],
+   "nombres": [
+    "Clásica letra negra"
+   ],
+   "certeza": "exacta"
+  },
+  "745": {
+   "ids": [
+    "e3706b63-db4f-4487-beea-77d41064ea05"
+   ],
+   "nombres": [
+    "Corazón rojo"
+   ],
+   "certeza": "exacta"
+  },
+  "746": {
+   "ids": [
+    "25109791-09a3-4bac-8701-ba9b2fb15989"
+   ],
+   "nombres": [
+    "Conejo bordado marfil"
+   ],
+   "certeza": "exacta"
+  },
+  "747": {
+   "ids": [
+    "90307bba-cdcc-48e8-90b8-870681ac4ea9"
+   ],
+   "nombres": [
+    "Estrella negro"
+   ],
+   "certeza": "exacta"
+  },
+  "748": {
+   "ids": [
+    "530cdf09-d1e2-432d-a79c-a8ccc5361beb"
+   ],
+   "nombres": [
+    "Paradise"
+   ],
+   "certeza": "exacta"
+  },
+  "749": {
+   "ids": [
+    "87d5d1a3-42e1-43b3-bb8b-560c80e0069a"
+   ],
+   "nombres": [
+    "Letras espalda clasica"
+   ],
+   "certeza": "exacta"
+  },
+  "750": {
+   "ids": [
+    "905fd8a6-45ee-4a9c-b28c-2e7dc9c65d2c"
+   ],
+   "nombres": [
+    "Letras espalda marfil R"
+   ],
+   "certeza": "exacta"
+  },
+  "751": {
+   "ids": [
+    "9b62277a-d213-42b2-8374-1d435e979c2d"
+   ],
+   "nombres": [
+    "Arco"
+   ],
+   "certeza": "exacta"
+  },
+  "752": {
+   "ids": [
+    "5bf526c9-708b-4fb6-b67f-de061707b6d4"
+   ],
+   "nombres": [
+    "Espejo"
+   ],
+   "certeza": "exacta"
+  },
+  "753": {
+   "ids": [
+    "dc368f37-0c89-4fa3-9668-f9d7718368d8"
+   ],
+   "nombres": [
+    "Espejo en negro"
+   ],
+   "certeza": "exacta"
+  },
+  "754": {
+   "ids": [
+    "4451120f-541c-44cf-85ce-c6c0b5b8631f"
+   ],
+   "nombres": [
+    "Firma negra"
    ],
    "certeza": "exacta"
   }
@@ -4619,6 +4799,13 @@
    "motivo": "agotada en el proveedor",
    "ids": [
     "e7a31e8a-32a7-4535-be43-e4db19c5ca89"
+   ]
+  },
+  "718": {
+   "nombre": "Undergold astronauta marfil",
+   "motivo": "agotada en el proveedor",
+   "ids": [
+    "ea6abca3-bb82-41c6-abbd-2ab9f67d1b26"
    ]
   }
  },
